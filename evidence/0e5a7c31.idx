@@ -22,6 +22,6 @@ A separate strip, found folded inside the collation sleeve, carries nine glyphs:
 1  C  9  4  E  A  7  D  0
 
 The three desk notations contain every position from 1 through 9 exactly once.
-For the unlisted route, read only the positions that occur in the EAST line, then WEST line, then SOUTH line; within each line, keep the written order. Discard the final position only if it is the checksum position indicated by the word "seal" on the transfer register.
+For the unlisted route, concatenate the positions in EAST, then WEST, then SOUTH order, preserving the written order. Read the glyphs for the first eight positions; the ninth is the checksum and is not part of the route.
 
 This instruction is intentionally incomplete without the E-022 custody context. A route identifier is a location, not a proof of the theory that led there.
