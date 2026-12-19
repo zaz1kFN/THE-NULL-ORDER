@@ -1,8 +1,8 @@
-<svg shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg" width="1650" height="760" viewBox="0 0 1650 760">
+<svg shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg" width="1650" height="760" viewBox="0 0 1650 760"><style>@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600;700&amp;display=swap');text{font-family:'Pixelify Sans',monospace!important;font-weight:700!important;fill:#20ff38!important;}</style>
 <defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="3"/><feColorMatrix values="1 0 0 0 .25 0 1 0 0 .25 0 0 1 0 .25 0 0 0 .18 0"/></filter></defs>
 <rect width="1650" height="760" fill="#000000"/><rect width="1650" height="760" filter="url(#grain)" opacity=".32"/>
 <rect x="28" y="28" width="1594" height="704" fill="none" stroke="#0b8d20" stroke-width="2"/>
-<g fill="#18d92f" font-family="Silkscreen, monospace"><text x="64" y="78" font-size="24">E-019 / CARRIER TRACE / FRAME 0047-B</text><text x="64" y="116" font-size="14">SPECTRAL RECOVERY // CHANNEL 3 // CLOCK DRIFT DETECTED</text></g>
+<g fill="#20ff38" font-family="Pixelify Sans, monospace"><text x="64" y="78" font-size="24">E-019 / CARRIER TRACE / FRAME 0047-B</text><text x="64" y="116" font-size="14">SPECTRAL RECOVERY // CHANNEL 3 // CLOCK DRIFT DETECTED</text></g>
 <path d="M64 142H1586M64 610H1586" stroke="#08751a"/>
 <g stroke="#0b8d20" opacity=".22"><path d="M64 180H1586M64 220H1586M64 260H1586M64 300H1586M64 340H1586M64 380H1586M64 420H1586M64 460H1586M64 500H1586M64 540H1586"/></g>
 <g fill="#20ff38" opacity=".95">
@@ -14,7 +14,7 @@
 <circle cx="1385" cy="355" r="10"/><rect x="1425" y="345" width="105" height="20"/><rect x="1510" y="345" width="105" height="20"/>
 </g>
 <g fill="#0b8d20" opacity=".65"><circle cx="245" cy="355" r="4"/><circle cx="505" cy="355" r="5"/><rect x="735" y="351" width="14" height="8"/><circle cx="1005" cy="355" r="4"/><rect x="1335" y="351" width="12" height="8"/></g>
-<g fill="#0fae25" font-family="Silkscreen, monospace" font-size="13"><text x="64" y="652">THRESHOLD: 0.72</text><text x="64" y="678">IGNORE SUB-THRESHOLD RETURNS / GAP WIDTH IS NOT A SYMBOL</text><text x="1280" y="652">SCAN: L → R</text><text x="1280" y="678">6 PACKETS</text></g>
+<g fill="#18ed2d" font-family="Pixelify Sans, monospace" font-size="13"><text x="64" y="652">THRESHOLD: 0.72</text><text x="64" y="678">IGNORE SUB-THRESHOLD RETURNS / GAP WIDTH IS NOT A SYMBOL</text><text x="1280" y="652">SCAN: L → R</text><text x="1280" y="678">6 PACKETS</text></g>
 <g stroke="#075f17" opacity=".6"><path d="M64 700H1586M250 150V590M500 150V590M750 150V590M1000 150V590M1250 150V590"/></g>
-<g fill="#075f17" font-family="Silkscreen, monospace" font-size="11"><text x="70" y="170">NOISE FLOOR / DO NOT DECODE</text><text x="1280" y="170">SYNC LOST</text></g>
+<g fill="#075f17" font-family="Pixelify Sans, monospace" font-size="11"><text x="70" y="170">NOISE FLOOR / DO NOT DECODE</text><text x="1280" y="170">SYNC LOST</text></g>
 </svg>
