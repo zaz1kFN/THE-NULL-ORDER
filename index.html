@@ -7,9 +7,9 @@
 <section class="window">
 <div class="tiny">INPUT STREAM: 0x00 / SOURCE NOT FOUND</div>
 <div class="rule"></div>
-<p class="tiny">13 / 01 / 18 / 07 / 09 / 14</p>
-<div class="noise">13&nbsp; 01&nbsp; 18&nbsp; 07&nbsp; 09&nbsp; 14</div>
-<p class="prompt">Шесть значений. Один порядок чтения. Никаких разделителей, кроме тех, что уже присутствуют.</p>
+<p class="tiny">18 / 15 / 18 / 18 / 09 / 13</p>
+<div class="noise">18&nbsp; 15&nbsp; 18&nbsp; 18&nbsp; 09&nbsp; 13</div>
+<p class="prompt">Запись сделана задом наперёд. Сначала восстановите направление последовательности, затем примените нумерацию латинского алфавита: A=1 ... Z=26. Не переставляйте цифры внутри пар.</p>
 <div class="rule"></div>
 <div class="tiny">TRANSMISSION WINDOW / OPEN</div>
 <p class="tiny">Приём открыт. Время на решение не ограничено.</p>
@@ -20,7 +20,7 @@
 </main>
 <script>
 (()=>{const input=document.getElementById("answer"),status=document.getElementById("status");
-function check(){const value=input.value.trim().toUpperCase();if(value==="MARGIN"){sessionStorage.setItem("no_000_pass","1");location.href="network/7f2a91c4.html"}else{status.textContent="REJECTED / "+(value?"VALUE DOES NOT MATCH":"EMPTY TRANSMISSION");input.select()}}
+function check(){const value=input.value.trim().toUpperCase();if(value==="MIRROR"){sessionStorage.setItem("no_000_pass","1");location.href="network/7f2a91c4.html"}else{status.textContent="REJECTED / "+(value?"VALUE DOES NOT MATCH":"EMPTY TRANSMISSION");input.select()}}
 document.getElementById("send").addEventListener("click",check);input.addEventListener("keydown",e=>{if(e.key==="Enter")check()});
 })();
 </script><script src="assets/lockout.js"></script></body></html>
