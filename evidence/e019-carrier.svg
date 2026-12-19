@@ -11,7 +11,7 @@
 <circle cx="570" cy="355" r="10"/><rect x="610" y="345" width="105" height="20"/>
 <rect x="780" y="345" width="105" height="20"/><circle cx="925" cy="355" r="10"/><circle cx="965" cy="355" r="10"/>
 <rect x="1075" y="345" width="70" height="20"/><rect x="1160" y="345" width="70" height="20"/><rect x="1245" y="345" width="70" height="20"/>
-<circle cx="1385" cy="355" r="10"/><rect x="1425" y="345" width="105" height="20"/><rect x="1545" y="345" width="60" height="20"/>
+<circle cx="1385" cy="355" r="10"/><rect x="1425" y="345" width="105" height="20"/><rect x="1510" y="345" width="105" height="20"/>
 </g>
 <g fill="#777" opacity=".65"><circle cx="245" cy="355" r="4"/><circle cx="505" cy="355" r="5"/><rect x="735" y="351" width="14" height="8"/><circle cx="1005" cy="355" r="4"/><rect x="1335" y="351" width="12" height="8"/></g>
 <g fill="#888" font-family="monospace" font-size="13"><text x="64" y="652">THRESHOLD: 0.72</text><text x="64" y="678">IGNORE SUB-THRESHOLD RETURNS / GAP WIDTH IS NOT A SYMBOL</text><text x="1280" y="652">SCAN: L → R</text><text x="1280" y="678">6 PACKETS</text></g>
