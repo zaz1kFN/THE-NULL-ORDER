@@ -1,0 +1,25 @@
+N.O. / E-023 / COMPARISON RULES
+
+PURPOSE
+Compare the three event logs without manufacturing a total order.
+
+NORMALIZATION
+For a recorder with a clock ahead, subtract the estimated offset.
+For a recorder with a clock behind, add the estimated offset.
+Carry the full stated uncertainty through every comparison.
+
+ALLOWED CONCLUSIONS
+- definitely earlier
+- definitely later
+- order unresolved
+
+NOT ALLOWED
+- choosing a midpoint and treating it as exact
+- assuming two matching marks are the same physical object
+- inferring movement from a timestamp alone
+- treating the bench test as proof of the earlier clock state
+
+TASK
+Create a pairwise comparison table for K-2, M-7, Q-1, T-5 and V-3.
+For every proposed ordering, cite the source lines and show the uncertainty interval.
+Then identify the smallest additional primary record that could resolve the largest remaining ambiguity.
