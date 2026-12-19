@@ -74,18 +74,19 @@
     try {
       const state = await request(isFinal ? "start" : "status");
       if (state.expired) return lockPage();
+      const input = document.getElementById("answer");
+      const send = document.getElementById("send");
+      if (input) input.disabled = false;
+      if (send) send.disabled = false;
       if (state.started && state.expires_at) {
         expiresAt = Date.parse(state.expires_at);
-        if (timer) {
-          const input = document.getElementById("answer");
-          const send = document.getElementById("send");
-          if (input) input.disabled = false;
-          if (send) send.disabled = false;
-          const wait = document.getElementById("wait");
-          if (wait) wait.textContent = "24 HOURS FROM FIRST ENTRY / SERVER CLOCK ACTIVE";
-          updateTimer();
-          timerInterval = setInterval(updateTimer, 1000);
-        }
+        const wait = document.getElementById("wait");
+        if (wait) wait.textContent = "24 HOURS FROM FIRST ENTRY / SERVER CLOCK ACTIVE";
+        updateTimer();
+        timerInterval = setInterval(updateTimer, 1000);
+      } else {
+        const wait = document.getElementById("wait");
+        if (wait) wait.textContent = "CLOCK STATUS PENDING / INPUT ENABLED";
       }
       document.documentElement.style.visibility = "visible";
       setInterval(refreshStatus, 10000);
