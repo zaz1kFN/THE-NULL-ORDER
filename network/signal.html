@@ -27,7 +27,7 @@ h1{font-size:20px;font-weight:normal;letter-spacing:.12em}p{color:#c7c7c7}.puzzl
 <script>
 (()=>{if(sessionStorage.getItem("no_005_pass")!=="1"){document.body.innerHTML='<main><section class="panel">SESSION NOT FOUND<br>COMPLETE RECORD 005 FIRST.</section></main>';return}
 const input=document.getElementById("answer"),send=document.getElementById("send"),status=document.getElementById("status");
-function check(){if(input.value.trim().toUpperCase()==="DARK"){status.textContent="MATCH / ROUTE ACCEPTED";sessionStorage.setItem("no_006_pass","1");send.disabled=true;input.disabled=true;setTimeout(()=>location.href="index.html",900)}else status.textContent="NO MATCH / SEPARATE THE FOUR SIGNAL GROUPS"}
+function check(){if(input.value.trim().toUpperCase()==="SHADOW"){status.textContent="MATCH / ROUTE ACCEPTED";sessionStorage.setItem("no_006_pass","1");send.disabled=true;input.disabled=true;setTimeout(()=>location.href="index.html",900)}else status.textContent="NO MATCH / SEPARATE THE FOUR SIGNAL GROUPS"}
 send.addEventListener("click",check);input.addEventListener("keydown",e=>{if(e.key==="Enter")check()});
 })();
 </script></body></html>
