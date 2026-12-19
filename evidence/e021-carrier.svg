@@ -1,18 +1,18 @@
-<svg shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900"><style>@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600;700&amp;display=swap');text{font-family:'Pixelify Sans',monospace!important;font-weight:700!important;fill:#20ff38!important;}</style>
+<svg shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900"><defs><style>@font-face{font-family:'IBM VGA';src:url('https://fontpixel.com/downloads/ibm-vga-16px-square.woff2') format('woff2');font-display:block;}text{font-family:'IBM VGA',monospace!important;font-weight:normal!important;}</style></defs>
 <rect width="1400" height="900" fill="#000000"/><rect x="25" y="25" width="1350" height="850" fill="none" stroke="#0b8d20" stroke-width="2"/>
-<g fill="#20ff38" font-family="Pixelify Sans, monospace"><text x="62" y="75" font-size="24">ARCHIVE SCAN / FRAME 006 / CARRIER FRAGMENT</text><text x="62" y="112" font-size="14">REGISTER DAMAGE: 31% // RECOVERY METHOD: COLUMN TRACE</text></g>
+<g fill="#20ff38" font-family="IBM VGA, monospace"><text x="62" y="75" font-size="24">ARCHIVE SCAN / FRAME 006 / CARRIER FRAGMENT</text><text x="62" y="112" font-size="14">REGISTER DAMAGE: 31% // RECOVERY METHOD: COLUMN TRACE</text></g>
 <path d="M60 140H1340" stroke="#08751a"/>
 <g stroke="#063d10" fill="none"><rect x="70" y="180" width="1260" height="340"/><path d="M70 248H1330M70 316H1330M70 384H1330M70 452H1330M280 180V520M490 180V520M700 180V520M910 180V520M1120 180V520"/></g>
-<g fill="#20ff38" font-family="Pixelify Sans, monospace" font-size="25" text-anchor="middle">
+<g fill="#20ff38" font-family="IBM VGA, monospace" font-size="25" text-anchor="middle">
 <text x="175" y="225">04</text><text x="385" y="225">02</text><text x="595" y="225">07</text><text x="805" y="225">14</text><text x="1015" y="225">04</text><text x="1225" y="225">02</text>
 <text x="175" y="293">19</text><text x="385" y="293">11</text><text x="595" y="293">00</text><text x="805" y="293">03</text><text x="1015" y="293">18</text><text x="1225" y="293">22</text>
 <text x="175" y="361">07</text><text x="385" y="361">14</text><text x="595" y="361">04</text><text x="805" y="361">02</text><text x="1015" y="361">07</text><text x="1225" y="361">14</text>
 <text x="175" y="429">12</text><text x="385" y="429">05</text><text x="595" y="429">21</text><text x="805" y="429">09</text><text x="1015" y="429">04</text><text x="1225" y="429">02</text>
 <text x="175" y="497">03</text><text x="385" y="497">17</text><text x="595" y="497">08</text><text x="805" y="497">14</text><text x="1015" y="497">06</text><text x="1225" y="497">20</text>
 </g>
-<g fill="#0b8d20" font-family="Pixelify Sans, monospace" font-size="13"><text x="70" y="555">ROW 01 = REGISTER / READ LEFT TO RIGHT</text><text x="70" y="590">TAKE THE FIRST FIVE CELLS / REPEAT AFTER CELL FIVE</text></g>
+<g fill="#0b8d20" font-family="IBM VGA, monospace" font-size="13"><text x="70" y="555">ROW 01 = REGISTER / READ LEFT TO RIGHT</text><text x="70" y="590">TAKE THE FIRST FIVE CELLS / REPEAT AFTER CELL FIVE</text></g>
 <path d="M60 620H1340" stroke="#075f17"/>
-<g fill="#20ff38" font-family="Pixelify Sans, monospace" font-size="26" text-anchor="middle"><text x="300" y="700" letter-spacing="13">MPKSB</text></g>
-<g fill="#12bd29" font-family="Pixelify Sans, monospace" font-size="15"><text x="70" y="770">ALPHABET: A=00 ... Z=25</text><text x="70" y="804">SUBTRACT THE REGISTER STREAM FROM THE CARRIER</text><text x="70" y="838">REGISTER REPEATS AFTER ITS LAST CELL</text></g>
-<g fill="#075f17" font-family="Pixelify Sans, monospace" font-size="11"><text x="1140" y="770">BAD ROWS ARE DECOYS</text><text x="1140" y="804">FRAME 006-B</text></g>
+<g fill="#20ff38" font-family="IBM VGA, monospace" font-size="26" text-anchor="middle"><text x="300" y="700" letter-spacing="13">MPKSB</text></g>
+<g fill="#12bd29" font-family="IBM VGA, monospace" font-size="15"><text x="70" y="770">ALPHABET: A=00 ... Z=25</text><text x="70" y="804">SUBTRACT THE REGISTER STREAM FROM THE CARRIER</text><text x="70" y="838">REGISTER REPEATS AFTER ITS LAST CELL</text></g>
+<g fill="#075f17" font-family="IBM VGA, monospace" font-size="11"><text x="1140" y="770">BAD ROWS ARE DECOYS</text><text x="1140" y="804">FRAME 006-B</text></g>
 </svg>
