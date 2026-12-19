@@ -1,0 +1,9 @@
+record,source,claim,status
+R1,dispatch copy,received at North desk,transcribed
+R2,relay copy,carbon made at Relay desk,transcribed
+R3,index card,North desk listed first,amended
+R4,margin note,same mark different custody,unverified
+R5,late summary,two copies describe one event,inferred
+R6,register fragment,entry order follows desk workflow,partial
+
+No row is independently authenticated. "Transcribed" describes the present copy, not the original record.
