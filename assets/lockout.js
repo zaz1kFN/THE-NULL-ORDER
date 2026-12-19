@@ -70,6 +70,10 @@
       if (state.started && state.expires_at) {
         expiresAt = Date.parse(state.expires_at);
         if (timer) {
+          const input = document.getElementById("answer");
+          const send = document.getElementById("send");
+          if (input) input.disabled = false;
+          if (send) send.disabled = false;
           const wait = document.getElementById("wait");
           if (wait) wait.textContent = "24 HOURS FROM FIRST ENTRY / SERVER CLOCK ACTIVE";
           updateTimer();
