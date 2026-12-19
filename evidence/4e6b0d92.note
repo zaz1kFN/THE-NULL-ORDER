@@ -1,0 +1,14 @@
+N.O. / E-023 / CALIBRATION MEMO
+
+A later bench test produced the following clock estimates:
+Recorder A: displayed time may be 4 minutes ahead of reference.
+Recorder B: displayed time may be 3 minutes behind reference.
+Recorder C: displayed time may be 1 minute ahead of reference.
+
+Each estimate has an uncertainty of at least ±2 minutes.
+The bench test occurred after recovery. No continuous calibration record survives.
+
+IMPORTANT
+Do not treat the estimates as exact corrections.
+A corrected timestamp is an interval, not a point.
+The test does not establish that the drift was constant during the recording period.
