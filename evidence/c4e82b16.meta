@@ -4,9 +4,9 @@ A second evidence packet for THE NULL ORDER.
 
 ## Contents
 
-- `echo-versions.txt` — three textual witnesses with a punctuation and line-break discrepancy.
-- `signal-samples.csv` — a 32-sample binary signal. Treat the sample index as sequence order, not elapsed time.
-- `translation-witness.txt` — one source sentence, two translations, and a context card.
+- `2e94b1c7.seg` — three textual witnesses with a punctuation and line-break discrepancy.
+- `8c31d5a0.dat` — a 32-sample binary signal. Treat the sample index as sequence order, not elapsed time.
+- `5a07f2e9.frag` — one source sentence, two translations, and a context card.
 
 ## Route dependencies
 
