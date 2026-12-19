@@ -133,3 +133,42 @@ p,li,.intro,.desc,.network-intro{color:#a99894!important}
 .art{filter:grayscale(.72) sepia(.28) hue-rotate(305deg) saturate(1.35) contrast(1.18) blur(.25px)!important}
 .stamp{opacity:.58!important;filter:grayscale(.4)!important}
 @media(prefers-reduced-motion:reduce){html:after,body:before{animation:none!important}}
+
+
+/* LOW-GENERATION TRANSFER: no overlays, labels, counters or readable tape UI */
+body:before{content:none!important;display:none!important}
+html:after{display:none!important}
+body:after{
+ opacity:.52!important;
+ background:
+  repeating-linear-gradient(0deg,transparent 0 1px,#000b 2px,#ffffff08 3px 4px),
+  repeating-linear-gradient(90deg,#00000010 0 1px,transparent 1px 5px),
+  linear-gradient(180deg,#0008,transparent 24%,#0007 100%),
+  radial-gradient(ellipse at center,transparent 12%,#000 100%)!important;
+}
+html:before{opacity:.24!important;mix-blend-mode:overlay!important}
+body{
+ filter:brightness(.72) contrast(1.12) saturate(.48)!important;
+ background-image:
+  radial-gradient(ellipse at 18% 72%,#14201a44 0,transparent 38%),
+  radial-gradient(ellipse at 76% 22%,#25131a55 0,transparent 42%),
+  linear-gradient(180deg,#020303 0%,#080707 54%,#020202 100%)!important;
+}
+h1,h2,h3{color:#aaa09a!important;text-shadow:1px 0 #4b2024,-1px 0 #101010!important}
+a{color:#987477!important}
+p,li,.intro,.desc,.network-intro{color:#89817b!important}
+.panel,.node-link,.artifact{
+ border-color:#292222!important;
+ background:linear-gradient(145deg,#0b0a09ed,#030303f8)!important;
+ box-shadow:0 12px 40px #000!important;
+}
+.art,.frame img,img.visual-evidence{
+ filter:brightness(.42) contrast(1.18) grayscale(.48) sepia(.24) saturate(.62) blur(.45px)!important;
+}
+figure,.frame{overflow:hidden;position:relative}
+figure:after,.frame:after{
+ content:"";position:absolute;inset:0;pointer-events:none;
+ background:repeating-linear-gradient(0deg,transparent 0 2px,#0008 3px 4px),linear-gradient(90deg,#0008,transparent 18%,transparent 78%,#0009);
+ mix-blend-mode:multiply;opacity:.72;
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
