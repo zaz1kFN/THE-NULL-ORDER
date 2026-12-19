@@ -205,3 +205,22 @@ a{color:#ef777b!important;text-shadow:none!important}
 .footer,footer{color:#b6a2a1!important;border-color:#67434a!important}
 .art,.frame img,img.visual-evidence{filter:brightness(.62) contrast(1.12) grayscale(.35) sepia(.18) saturate(.72) blur(.2px)!important}
 figure:after,.frame:after{opacity:.38!important}
+
+/* VISIBILITY PASS 2 — readable archive, not near-black */
+html,body{background:#242124!important;color:#f1e9e3!important}
+body{background-image:radial-gradient(ellipse at 50% 20%,#514047 0,transparent 62%),linear-gradient(180deg,#302a2d 0%,#242124 58%,#1d1b1e 100%)!important}
+body:after{opacity:.08!important}
+html:before{opacity:.045!important}
+h1,h2,h3{color:#fff4ec!important}
+p,li,.intro,.desc,.network-intro{color:#e0d5cf!important}
+a{color:#ff9295!important}
+.signal,.eyebrow,.tag,small,.node-arrow,.node-num{color:#ff9b9e!important}
+.panel,.node-link,.artifact{background:linear-gradient(145deg,#40373c,#302a2e)!important;border-color:#80616a!important;color:#f8eee9!important;box-shadow:0 9px 26px #0005,inset 0 1px #ffffff12!important}
+.panel:hover,.node-link:hover{background:linear-gradient(145deg,#504148,#393136)!important;border-color:#c17a82!important}
+.artifact pre,pre{color:#fff0e8!important}
+.artifact .sub,.stage{color:#e0c5c5!important}
+.rule,.track{background:#927078!important}
+.stamp{color:#ffaaa9!important;border-color:#b86b73!important;background:#5a30382b!important}
+.answer input{background:#211d20!important;color:#fff!important;border-color:#a2767e!important}
+button.submit{background:#bd3945!important}
+.footer,footer{color:#d2c0bd!important}
