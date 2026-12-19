@@ -1,0 +1,13 @@
+E-024 / PACK INDEX
+
+3e7a1c90.bin — slot inventory
+8b2d5f41.raw — order of handoff
+4c9e0a72.note — handling rule
+
+REQUIRED REPORT
+- State the sequence of slots after excluding the duplicate.
+- Quote the record that justifies exclusion.
+- Give the resulting five-character routing token.
+- Explain why the slot numbers are not read numerically.
+
+This packet is a fictional evidence exercise.
