@@ -338,3 +338,15 @@ button.submit:hover{background:#ccc!important}
  filter:grayscale(1) brightness(.8) contrast(1.05)!important;
 }
 figure,.frame{background:#050505!important;border:1px solid #333!important}
+
+/* IMAGE VISIBILITY — keep monochrome terminal UI, make evidence unmistakably visible */
+.art{display:block!important;opacity:1!important;filter:none!important}
+.art svg{display:block!important;width:100%!important;height:auto!important;opacity:1!important;filter:grayscale(1) brightness(1.75) contrast(1.35)!important}
+img{opacity:1!important;visibility:visible!important}
+img.visual-evidence,.frame img,.shot img,.node-link img{
+ display:block!important;visibility:visible!important;opacity:1!important;
+ filter:grayscale(1) brightness(1.28) contrast(1.35)!important;
+}
+.frame,.shot,figure{display:block!important;visibility:visible!important;background:#080808!important}
+.frame img,.shot img{min-height:180px;object-fit:contain;background:#080808}
+.node-link img{max-height:230px!important;object-fit:cover!important;background:#080808}
