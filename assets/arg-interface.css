@@ -1,29 +1,29 @@
 /* THE NULL ORDER — phosphor bitmap interface */
-@import url('https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&display=swap');
 :root{color-scheme:dark;--acid:#20ff38;--acid2:#12d92c;--dim:#087d1b;--black:#000}
 *{box-sizing:border-box}
-html,body{background:#000!important;color:var(--acid)!important;font-family:'Silkscreen',monospace!important;font-size:13px!important;letter-spacing:0!important}
+html,body{background:#000!important;color:var(--acid)!important;font-family:'Pixelify Sans',monospace!important;font-size:18px!important;font-weight:600!important;letter-spacing:0!important}
 body{min-height:100vh;position:relative}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;background:repeating-linear-gradient(0deg,transparent 0 3px,#20ff3809 4px);opacity:.55}
 body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:89;box-shadow:inset 0 0 100px #000;background:radial-gradient(ellipse at center,transparent 48%,#000b 100%)}
 main{width:min(920px,100%)!important;position:relative;z-index:1}
 .bar,.panel,.window,.terminal,.card{background:#000!important;border:2px solid var(--acid2)!important;box-shadow:0 0 10px #00ff241c,inset 0 0 18px #00ff2408!important}
-.bar{color:var(--acid)!important;font:10px 'Silkscreen',monospace!important;line-height:1.9!important;text-transform:uppercase}
+.bar{color:var(--acid)!important;font:600 15px 'Pixelify Sans',monospace!important;line-height:1.9!important;text-transform:uppercase}
 .panel{padding:clamp(14px,3vw,26px)!important}
-.tiny,.status,.foot,.tag,.eyebrow{color:#18d52e!important;font:10px 'Silkscreen',monospace!important;letter-spacing:0!important;text-transform:uppercase}
+.tiny,.status,.foot,.tag,.eyebrow{color:#18d52e!important;font:600 14px 'Pixelify Sans',monospace!important;letter-spacing:0!important;text-transform:uppercase}
 .rule{background:var(--acid)!important;height:2px!important;box-shadow:0 0 8px #20ff3855!important}
-h1,h2,h3,.brand-title{font-family:'Silkscreen',monospace!important;font-weight:700!important;letter-spacing:0!important;color:var(--acid)!important;text-transform:uppercase;text-shadow:2px 2px 0 #087817,0 0 8px #20ff3855!important}
+h1,h2,h3,.brand-title{font-family:'Pixelify Sans',monospace!important;font-weight:700!important;letter-spacing:0!important;color:var(--acid)!important;text-transform:uppercase;text-shadow:2px 2px 0 #087817,0 0 8px #20ff3855!important}
 h1,h2,h3{font-size:clamp(17px,3vw,29px)!important;line-height:1.65!important}
-p{font:clamp(12px,1.65vw,16px)/1.8 'Silkscreen',monospace!important;color:#20ff38!important;letter-spacing:0!important}
+p{font:600 clamp(17px,2vw,22px)/1.55 'Pixelify Sans',monospace!important;color:#20ff38!important;letter-spacing:0!important}
 a{color:var(--acid)!important;text-decoration:none!important;border-bottom:1px dotted var(--acid2)}
 a:hover{color:#b4ffba!important;text-shadow:0 0 12px #3cff5b!important}
-input,textarea,select{background:#000!important;color:var(--acid)!important;border:2px solid var(--acid2)!important;padding:12px!important;font:12px 'Silkscreen',monospace!important;box-shadow:inset 0 0 14px #00ff2412!important}
-button{background:#000!important;color:var(--acid)!important;border:2px solid var(--acid2)!important;padding:10px 14px!important;font:10px 'Silkscreen',monospace!important;cursor:pointer!important}
+input,textarea,select{background:#000!important;color:var(--acid)!important;border:2px solid var(--acid2)!important;padding:12px!important;font:600 17px 'Pixelify Sans',monospace!important;box-shadow:inset 0 0 14px #00ff2412!important}
+button{background:#000!important;color:var(--acid)!important;border:2px solid var(--acid2)!important;padding:10px 14px!important;font:600 15px 'Pixelify Sans',monospace!important;cursor:pointer!important}
 button:hover{background:#06210a!important;box-shadow:0 0 12px #20ff3855!important}
 img,.puzzle{image-rendering:pixelated!important}
 .brand-mark{display:block;width:min(230px,65%);height:auto;margin:8px auto 18px;filter:none!important;image-rendering:pixelated}
-.brand-title{text-align:center!important;font-size:clamp(21px,4vw,36px)!important;line-height:1.5!important}
-.brand-subtitle{text-align:center!important;font-size:10px!important;letter-spacing:1px!important}
+.brand-title{text-align:center!important;font-size:clamp(30px,5vw,48px)!important;line-height:1.5!important}
+.brand-subtitle{text-align:center!important;font-size:15px!important;letter-spacing:0!important}
 .entry{gap:9px!important}
 .status{min-height:25px!important;margin-top:12px!important}
 @media(max-width:600px){main{padding:8px!important}.bar{font-size:8px!important;flex-wrap:wrap}.panel{padding:13px!important}.entry{flex-direction:column!important}input,button{min-height:42px}}
