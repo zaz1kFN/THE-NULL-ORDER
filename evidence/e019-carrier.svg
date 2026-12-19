@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="650" viewBox="0 0 1400 650">
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="620" viewBox="0 0 1650 620">
 <defs><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3"/><feColorMatrix values="1 0 0 0 .25 0 1 0 0 .25 0 0 1 0 .25 0 0 0 .24 0"/></filter></defs>
-<rect width="1400" height="650" fill="#030303"/><rect width="1400" height="650" filter="url(#n)" opacity=".55"/>
+<rect width="1650" height="620" fill="#030303"/><rect width="1650" height="620" filter="url(#n)" opacity=".55"/>
 <g fill="#e6e6e6" opacity=".92">
-<!-- S ... --> <circle cx="110" cy="320" r="10"/><circle cx="150" cy="320" r="10"/><circle cx="190" cy="320" r="10"/>
-<!-- H .... --> <circle cx="330" cy="320" r="10"/><circle cx="370" cy="320" r="10"/><circle cx="410" cy="320" r="10"/><circle cx="450" cy="320" r="10"/>
-<!-- A .- --> <circle cx="590" cy="320" r="10"/><rect x="630" y="310" width="105" height="20"/>
-<!-- D -.. --> <rect x="825" y="310" width="105" height="20"/><circle cx="970" cy="320" r="10"/><circle cx="1010" cy="320" r="10"/>
-<!-- O --- --> <rect x="1090" y="310" width="70" height="20"/><rect x="1175" y="310" width="70" height="20"/><rect x="1260" y="310" width="70" height="20"/>
-<!-- W .-- --> <circle cx="110" cy="455" r="10"/><rect x="150" y="445" width="105" height="20"/><rect x="275" y="445" width="105" height="20"/>
+<circle cx="85" cy="320" r="10"/><circle cx="125" cy="320" r="10"/><circle cx="165" cy="320" r="10"/>
+<circle cx="300" cy="320" r="10"/><circle cx="340" cy="320" r="10"/><circle cx="380" cy="320" r="10"/><circle cx="420" cy="320" r="10"/>
+<circle cx="555" cy="320" r="10"/><rect x="595" y="310" width="105" height="20"/>
+<rect x="765" y="310" width="105" height="20"/><circle cx="910" cy="320" r="10"/><circle cx="950" cy="320" r="10"/>
+<rect x="1060" y="310" width="70" height="20"/><rect x="1145" y="310" width="70" height="20"/><rect x="1230" y="310" width="70" height="20"/>
+<circle cx="1370" cy="320" r="10"/><rect x="1410" y="310" width="105" height="20"/><rect x="1530" y="310" width="105" height="20"/>
 </g>
-<g fill="#999" font-family="monospace" font-size="21" letter-spacing="5"><text x="55" y="75">E-019 / CARRIER TRACE / FRAME 0047</text><text x="55" y="590">SHORT / LONG / GROUP BOUNDARIES ARE NOT MARKED</text></g>
-<g stroke="#aaa" opacity=".18"><path d="M50 145H1350M50 520H1350M50 265H1350"/></g>
+<g fill="#999" font-family="monospace" font-size="21" letter-spacing="5"><text x="55" y="75">E-019 / CARRIER TRACE / FRAME 0047</text><text x="55" y="570">SHORT / LONG / SIX GROUPS / READ LEFT TO RIGHT</text></g>
+<g stroke="#aaa" opacity=".18"><path d="M50 145H1600M50 500H1600M50 265H1600"/></g>
 </svg>
