@@ -38,6 +38,8 @@ async function check(){
   else if(result.ok){
    if(!solved.includes(current)){solved.push(current);localStorage.setItem('no_solved',JSON.stringify(solved));}
    feedback.className='feedback ok';feedback.textContent=data[current].success;render();
+  }else if(result.error==='locked'){
+   feedback.className='feedback bad';feedback.textContent='Сервер не подтвердил предыдущий документ. Восстановите цепочку по порядку.';
   }else if(result.error==='unknown_puzzle'){
    feedback.className='feedback bad';feedback.textContent='Для этого документа серверный ключ ещё не опубликован: материалы проходят подготовку.';
   }else if(response.status>=500){
