@@ -13,6 +13,8 @@
   const timer = document.getElementById("timer");
   let expiresAt = null;
   let locked = false;
+  let timerInterval = null;
+  let checkingExpiry = false;
 
   function lockPage(message) {
     if (locked) return;
@@ -23,6 +25,7 @@
 
   function showUnavailable() {
     if (locked) return;
+    locked = true;
     document.body.innerHTML = '<main style="max-width:760px;margin:10vh auto;padding:18px;font:14px/1.7 \'Lucida Console\',monospace;color:#ddd;background:#000"><section style="border:2px solid #777;padding:24px"><h2 style="font-size:16px;font-weight:normal">SESSION CHECK FAILED</h2><p>THE ARCHIVE CANNOT VERIFY THIS SESSION.</p><p>RELOAD WHEN CONNECTION IS RESTORED.</p></section></main>';
     document.documentElement.style.visibility = "visible";
   }
@@ -46,7 +49,11 @@
     const m = Math.floor((total % 3600) / 60);
     const s = total % 60;
     timer.textContent = [h,m,s].map(v => String(v).padStart(2,"0")).join(":");
-    if (left <= 0) refreshStatus();
+    if (left <= 0 && !checkingExpiry) {
+      checkingExpiry = true;
+      if (timerInterval) clearInterval(timerInterval);
+      refreshStatus();
+    }
   }
 
   async function refreshStatus() {
@@ -54,6 +61,7 @@
     try {
       const state = await request("status");
       if (state.expired) return lockPage();
+      checkingExpiry = false;
       if (state.started && state.expires_at) {
         expiresAt = Date.parse(state.expires_at);
         updateTimer();
@@ -77,7 +85,7 @@
           const wait = document.getElementById("wait");
           if (wait) wait.textContent = "24 HOURS FROM FIRST ENTRY / SERVER CLOCK ACTIVE";
           updateTimer();
-          setInterval(updateTimer, 1000);
+          timerInterval = setInterval(updateTimer, 1000);
         }
       }
       document.documentElement.style.visibility = "visible";
