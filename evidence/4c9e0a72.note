@@ -1,0 +1,13 @@
+E-024 / CONSERVATION NOTE
+
+The transfer slip contains six slot marks.
+The handoff register contains six movements.
+One slot is explicitly identified as a carbon duplicate.
+
+RULE
+1. Follow handoff order, not slot order.
+2. Exclude the slot identified as the carbon duplicate.
+3. Preserve the remaining slot symbols in the order encountered.
+4. Do not alphabetize or reverse the result.
+
+The resulting token is a routing label, not a person's name or a location.
