@@ -64,7 +64,6 @@
       checkingExpiry = false;
       if (state.started && state.expires_at) {
         expiresAt = Date.parse(state.expires_at);
-        updateTimer();
       }
     } catch (_) {
       showUnavailable();
