@@ -2,13 +2,11 @@
 <rect width="1200" height="760" fill="#030303"/><rect x="24" y="24" width="1152" height="712" fill="none" stroke="#777" stroke-width="2"/>
 <g fill="#aaa" font-family="monospace"><text x="60" y="78" font-size="23">EVENT LOG / RECOVERY IMAGE 007</text><text x="60" y="118" font-size="15">ROTATION: 13 / TIMESTAMPS ARE NOT ENCRYPTED</text></g>
 <path d="M60 145H1140" stroke="#666" stroke-width="2"/>
-<g fill="#ddd" font-family="monospace" font-size="27">
-<text x="90" y="230">04:11:42</text><text x="390" y="230" letter-spacing="3">CEBPRFF FGNEG</text><text x="1050" y="230" fill="#666">A</text>
-<text x="90" y="316">04:11:58</text><text x="390" y="316" letter-spacing="3">SVEFG ERFCBAFR</text><text x="1050" y="316" fill="#666">B</text>
-<text x="90" y="402">04:12:09</text><text x="390" y="402" letter-spacing="3">PNEEVRE YBFG</text><text x="1050" y="402" fill="#666">C</text>
+<g fill="#ddd" font-family="monospace" font-size="27"><text x="90" y="230">04:12:09</text><text x="390" y="230" letter-spacing="3">PNEEVRE YBFG</text><text x="1050" y="230" fill="#666">C</text>
+<text x="90" y="316">04:11:42</text><text x="390" y="316" letter-spacing="3">CEBPRFF FGNEG</text><text x="1050" y="316" fill="#666">A</text>
+<text x="90" y="402">04:13:01</text><text x="390" y="402" letter-spacing="3">OHSSRE FRNYRQ</text><text x="1050" y="402" fill="#666">E</text>
 <text x="90" y="488">04:12:31</text><text x="390" y="488" letter-spacing="3">RPUB ERGHEARQ</text><text x="1050" y="488" fill="#666">D</text>
-<text x="90" y="574">04:13:01</text><text x="390" y="574" letter-spacing="3">OHSSRE FRNYRQ</text><text x="1050" y="574" fill="#666">E</text>
-</g>
+<text x="90" y="574">04:11:58</text><text x="390" y="574" letter-spacing="3">SVEFG ERFCBAFR</text><text x="1050" y="574" fill="#666">B</text></g>
 <g stroke="#333"><path d="M60 260H1140M60 346H1140M60 432H1140M60 518H1140M60 604H1140"/></g>
 <g fill="#777" font-family="monospace" font-size="14"><text x="60" y="690">RESTORE THE ORIGINAL EVENT NAMES, THEN SORT BY TIME.</text></g>
 <g opacity=".18" stroke="#aaa"><path d="M0 0H1200M0 31H1200M0 62H1200M0 93H1200M0 124H1200M0 155H1200M0 186H1200M0 217H1200M0 248H1200M0 279H1200M0 310H1200M0 341H1200M0 372H1200M0 403H1200M0 434H1200M0 465H1200M0 496H1200M0 527H1200M0 558H1200M0 589H1200M0 620H1200M0 651H1200M0 682H1200M0 713H1200M0 744H1200"/></g>
