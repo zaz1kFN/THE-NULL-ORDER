@@ -1,9 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
-<rect width="1200" height="650" fill="#030303"/><rect x="28" y="24" width="1144" height="602" fill="none" stroke="#777" stroke-width="2"/>
-<g fill="#777" font-family="monospace"><text x="64" y="76" font-size="22">ARCHIVE SCAN / FRAME 006 / COPY DEGRADED</text><text x="64" y="112" font-size="14">CARRIER: ECHO / POLYALPHABETIC STREAM / RECOVERY REQUIRED</text></g>
-<path d="M60 138H1140M60 540H1140" stroke="#555"/>
-<g fill="#ddd" font-family="monospace" text-anchor="middle"><text x="600" y="300" font-size="112" letter-spacing="24">MPKSB</text></g>
-<g fill="#999" font-family="monospace"><text x="78" y="190" font-size="17">REPEAT KEY / ADDITIVE STREAM</text><text x="78" y="225" font-size="17">KEY REGISTER: 04 - 02 - 07 - 14</text><text x="78" y="585" font-size="15">ALPHABET INDEX: A=0 ... Z=25</text><text x="810" y="585" font-size="15">DO NOT READ AS A SINGLE SHIFT</text></g>
-<g stroke="#333" opacity=".8"><path d="M40 166H1160M40 172H1160M40 390H1160M40 396H1160M40 468H1160M40 474H1160"/></g>
-<g fill="#aaa" font-family="monospace" font-size="12"><text x="1020" y="190">NOISE 03</text><text x="1020" y="210">BLOCK 15</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<rect width="1400" height="900" fill="#030303"/><rect x="25" y="25" width="1350" height="850" fill="none" stroke="#777" stroke-width="2"/>
+<g fill="#aaa" font-family="monospace"><text x="62" y="75" font-size="24">ARCHIVE SCAN / FRAME 006 / CARRIER FRAGMENT</text><text x="62" y="112" font-size="14">REGISTER DAMAGE: 31% // RECOVERY METHOD: COLUMN TRACE</text></g>
+<path d="M60 140H1340" stroke="#666"/>
+<g stroke="#333" fill="none"><rect x="70" y="180" width="1260" height="340"/><path d="M70 248H1330M70 316H1330M70 384H1330M70 452H1330M280 180V520M490 180V520M700 180V520M910 180V520M1120 180V520"/></g>
+<g fill="#ddd" font-family="monospace" font-size="25" text-anchor="middle">
+<text x="175" y="225">04</text><text x="385" y="225">02</text><text x="595" y="225">07</text><text x="805" y="225">14</text><text x="1015" y="225">04</text><text x="1225" y="225">02</text>
+<text x="175" y="293">19</text><text x="385" y="293">11</text><text x="595" y="293">00</text><text x="805" y="293">03</text><text x="1015" y="293">18</text><text x="1225" y="293">22</text>
+<text x="175" y="361">07</text><text x="385" y="361">14</text><text x="595" y="361">04</text><text x="805" y="361">02</text><text x="1015" y="361">07</text><text x="1225" y="361">14</text>
+<text x="175" y="429">12</text><text x="385" y="429">05</text><text x="595" y="429">21</text><text x="805" y="429">09</text><text x="1015" y="429">04</text><text x="1225" y="429">02</text>
+<text x="175" y="497">03</text><text x="385" y="497">17</text><text x="595" y="497">08</text><text x="805" y="497">14</text><text x="1015" y="497">06</text><text x="1225" y="497">20</text>
+</g>
+<g fill="#777" font-family="monospace" font-size="13"><text x="70" y="555">ROW INDEX</text><text x="280" y="555">A</text><text x="490" y="555">B</text><text x="700" y="555">C</text><text x="910" y="555">D</text><text x="1120" y="555">E</text><text x="70" y="590">COLUMN TRACE / REPEATING REGISTER / FIRST FIVE VALID CELLS ONLY</text></g>
+<path d="M60 620H1340" stroke="#555"/>
+<g fill="#ddd" font-family="monospace" font-size="26" text-anchor="middle"><text x="300" y="700" letter-spacing="13">MPKSB</text></g>
+<g fill="#999" font-family="monospace" font-size="15"><text x="70" y="770">ALPHABET: A=00 ... Z=25</text><text x="70" y="804">SUBTRACT THE REGISTER STREAM FROM THE CARRIER</text><text x="70" y="838">REGISTER REPEATS AFTER ITS LAST CELL</text></g>
+<g fill="#555" font-family="monospace" font-size="11"><text x="1140" y="770">BAD ROWS ARE DECOYS</text><text x="1140" y="804">FRAME 006-B</text></g>
 </svg>
