@@ -1,26 +1,33 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090c10"><title>Спектр сигнала — THE NULL ORDER</title><style>
-:root{--bg:#090c10;--panel:#10171d;--line:#34434a;--ink:#d7dedb;--muted:#87969a;--accent:#9ec7bd;--warn:#c38d72}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#17262b 0,transparent 45%),var(--bg);color:var(--ink);font:14px/1.8 ui-monospace,SFMono-Regular,Consolas,monospace}
-main{width:min(900px,calc(100% - 32px));margin:0 auto;padding:32px 0 70px}
-a{color:var(--accent);text-decoration:none;border-bottom:1px solid #58736e}a:hover{color:#fff}
-header{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:14px;color:var(--muted);font-size:11px;letter-spacing:.13em}
-small,.tag{color:var(--accent);letter-spacing:.15em;font-size:10px}
-h1{font-size:clamp(30px,6vw,54px);line-height:1.05;font-weight:500;letter-spacing:-.05em;margin:28px 0 12px}
-p{color:#b4c0bd;max-width:760px}
-.panel{border:1px solid var(--line);background:linear-gradient(140deg,#121c21,#0c1217);padding:22px;margin:22px 0}
-h2{font-size:14px;font-weight:500;color:var(--accent);letter-spacing:.12em}
-pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#d4ded7;font-size:13px}
-nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-footer{border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:10px}
-</style><link rel="stylesheet" href="../assets/veil.css" /><link rel="stylesheet" href="../assets/afterimage.css"><link rel="stylesheet" href="../assets/cmd95.css"><script>document.documentElement.style.visibility="hidden";</script></head><body><main>
-<header><span>THE NULL ORDER / FIELD NETWORK</span><span>NODE 04 / 08</span></header>
-<small>RECOVERED ROUTE / SIGNAL</small><h1>Спектр сигнала</h1><p>В следующем пакете будет аудиофрагмент. Здесь зафиксирован протокол исследования: сохранить исходный файл, вычислить контрольную сумму, построить спектрограмму и описать обнаруженное без догадок.</p>
-<section class="panel"><h2>ЗАДАНИЕ УЗЛА</h2><p>Подготовьте воспроизводимый протокол анализа аудио: инструмент, параметры, контрольная сумма и наблюдения.</p><h2>ТРЕБОВАНИЯ К ДОКАЗАТЕЛЬСТВУ</h2><p>Не публикуйте личные данные и не запускайте неизвестные файлы.</p></section>
-<section class="panel"><h2>ПРОТОКОЛ</h2><pre>01 / Сохранить первичный источник
-02 / Зафиксировать дату и версию
-03 / Проверить независимым источником
-04 / Записать метод и ограничения
-05 / Отделить факт от гипотезы</pre></section>
-<section class="panel"><h2>ПАКЕТ E-018 / СИГНАЛ</h2><p>Данные для анализа: <a href="../evidence/8c31d5a0.dat">8c31d5a0.dat</a>. В файле 32 бинарных отсчёта. Частота дискретизации не указана — не придумывайте её. Опишите способ группировки и его ограничения.</p></section>
-<nav><a href="../index.html">← Центральный архив</a> <a href="./index.html">Следующий узел →</a></nav>
-<footer>THE NULL ORDER / НИ ОДИН ВЫВОД НЕ ПРИНИМАЕТСЯ БЕЗ ПРОИСХОЖДЕНИЯ ДАННЫХ</footer></main><script src="../assets/lockout.js"></script></body></html>
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000"><title>signal</title>
+<link rel="stylesheet" href="../assets/cmd95.css">
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#000;color:#ddd;font:14px/1.7 "Courier New",monospace}
+main{width:min(820px,100%);margin:6vh auto;padding:16px}.bar,.panel{border:2px solid #777;border-color:#aaa #333 #333 #aaa;background:#050505;padding:16px}
+.bar{font-size:11px;display:flex;justify-content:space-between;gap:12px}.panel{margin-top:15px}.tiny{font-size:10px;color:#999}.rule{height:1px;background:#555;margin:16px 0}
+h1{font-size:20px;font-weight:normal;letter-spacing:.12em}p{color:#c7c7c7}.puzzle{display:block;width:100%;height:auto;border:1px solid #777;background:#000;image-rendering:pixelated;margin:18px 0}
+.entry{display:flex;gap:8px}.entry input{flex:1;min-width:0;background:#000;color:#fff;border:2px solid #777;border-color:#333 #aaa #aaa #333;padding:12px;font:14px "Courier New",monospace}.entry button{background:#111;color:#fff;border:2px solid #888;border-color:#aaa #333 #333 #aaa;padding:10px 16px;font:12px "Courier New",monospace}.status{min-height:24px;color:#aaa;font-size:11px;margin-top:12px}
+@media(max-width:520px){main{padding:10px}.entry{flex-direction:column}}
+</style></head>
+<body><main>
+<div class="bar"><span>THE NULL ORDER / RECOVERED SIGNAL</span><span>RECORD 006</span></div>
+<section class="panel">
+<div class="tiny">INCOMING IMAGE / E-019</div><div class="rule"></div>
+<h1>THE CARRIER TRACE</h1>
+<p>Шестой узел. Перед вами изображение, извлечённое из повреждённого сигнала. В нём четыре группы импульсов.</p>
+<p>Короткий импульс и длинный импульс имеют разное значение. Разделите изображение на группы, переведите каждую группу в азбуку Морзе и прочитайте полученное слово.</p>
+<img class="puzzle" src="../evidence/e019-carrier.svg" alt="Повреждённая монохромная запись сигнала с четырьмя группами коротких и длинных импульсов">
+<div class="tiny">SOURCE: E-019 / FRAME 0047 / INTEGRITY: UNKNOWN</div>
+<div class="rule"></div>
+<div class="entry"><input id="answer" placeholder="ENTER DECODED WORD" autocomplete="off" spellcheck="false"><button id="send">DECODE</button></div>
+<div class="status" id="status">AWAITING INPUT</div>
+</section>
+<p class="tiny">06 / IMAGE IS ALSO A MESSAGE</p>
+</main>
+<script>
+(()=>{if(sessionStorage.getItem("no_005_pass")!=="1"){document.body.innerHTML='<main><section class="panel">SESSION NOT FOUND<br>COMPLETE RECORD 005 FIRST.</section></main>';return}
+const input=document.getElementById("answer"),send=document.getElementById("send"),status=document.getElementById("status");
+function check(){if(input.value.trim().toUpperCase()==="DARK"){status.textContent="MATCH / ROUTE ACCEPTED";sessionStorage.setItem("no_006_pass","1");send.disabled=true;input.disabled=true;setTimeout(()=>location.href="index.html",900)}else status.textContent="NO MATCH / SEPARATE THE FOUR SIGNAL GROUPS"}
+send.addEventListener("click",check);input.addEventListener("keydown",e=>{if(e.key==="Enter")check()});
+})();
+</script></body></html>
