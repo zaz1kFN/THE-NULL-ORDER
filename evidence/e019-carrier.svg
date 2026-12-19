@@ -1,17 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
-<defs><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0.6 0 0 0 0 0.6 0 0 0 0 0.6 0 0 0 .22 0"/></filter><linearGradient id="fade" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".08"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".06"/></linearGradient></defs>
-<rect width="1200" height="620" fill="#030303"/><rect width="1200" height="620" filter="url(#noise)" opacity=".55"/><rect width="1200" height="620" fill="url(#fade)"/>
-<g stroke="#aaa" opacity=".22"><path d="M0 72H1200M0 548H1200M0 120H1200M0 500H1200"/></g>
-<g fill="#e6e6e6" opacity=".9">
-<!-- D: -.. -->
-<rect x="120" y="286" width="92" height="15"/><circle cx="238" cy="293" r="8"/><circle cx="276" cy="293" r="8"/>
-<!-- A: .- -->
-<circle cx="402" cy="293" r="8"/><rect x="438" y="286" width="92" height="15"/>
-<!-- R: .-. -->
-<circle cx="656" cy="293" r="8"/><rect x="692" y="286" width="92" height="15"/><circle cx="810" cy="293" r="8"/>
-<!-- K: -.-. -->
-<rect x="920" y="286" width="92" height="15"/><circle cx="1038" cy="293" r="8"/><rect x="1074" y="286" width="92" height="15"/><circle cx="1184" cy="293" r="8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="650" viewBox="0 0 1400 650">
+<defs><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3"/><feColorMatrix values="1 0 0 0 .25 0 1 0 0 .25 0 0 1 0 .25 0 0 0 .24 0"/></filter></defs>
+<rect width="1400" height="650" fill="#030303"/><rect width="1400" height="650" filter="url(#n)" opacity=".55"/>
+<g fill="#e6e6e6" opacity=".92">
+<!-- S ... --> <circle cx="110" cy="320" r="10"/><circle cx="150" cy="320" r="10"/><circle cx="190" cy="320" r="10"/>
+<!-- H .... --> <circle cx="330" cy="320" r="10"/><circle cx="370" cy="320" r="10"/><circle cx="410" cy="320" r="10"/><circle cx="450" cy="320" r="10"/>
+<!-- A .- --> <circle cx="590" cy="320" r="10"/><rect x="630" y="310" width="105" height="20"/>
+<!-- D -.. --> <rect x="825" y="310" width="105" height="20"/><circle cx="970" cy="320" r="10"/><circle cx="1010" cy="320" r="10"/>
+<!-- O --- --> <rect x="1090" y="310" width="70" height="20"/><rect x="1175" y="310" width="70" height="20"/><rect x="1260" y="310" width="70" height="20"/>
+<!-- W .-- --> <circle cx="110" cy="455" r="10"/><rect x="150" y="445" width="105" height="20"/><rect x="275" y="445" width="105" height="20"/>
 </g>
-<g fill="#888" font-family="monospace" font-size="18" letter-spacing="5"><text x="54" y="64">E-019 / CARRIER TRACE</text><text x="54" y="584">NO CLOCK SOURCE // NO ORIGIN // FRAME 0047</text></g>
-<g stroke="#ddd" opacity=".3"><path d="M60 180h1080M60 430h1080"/></g>
+<g fill="#999" font-family="monospace" font-size="21" letter-spacing="5"><text x="55" y="75">E-019 / CARRIER TRACE / FRAME 0047</text><text x="55" y="590">SHORT / LONG / GROUP BOUNDARIES ARE NOT MARKED</text></g>
+<g stroke="#aaa" opacity=".18"><path d="M50 145H1350M50 520H1350M50 265H1350"/></g>
 </svg>
