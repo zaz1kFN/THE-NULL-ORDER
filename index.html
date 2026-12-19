@@ -22,7 +22,32 @@ const data=[
 let solved=JSON.parse(localStorage.getItem('no_solved')||'[]'),current=0;
 const $=id=>document.getElementById(id);
 function render(){const s=data[current];$('stages').innerHTML=data.map((x,i)=>'<button class="stage '+(i===current?'active ':'')+(solved.includes(i)?'done':'')+'" data-i="'+i+'"><span class="n">'+x.id+'</span><span>'+x.name+'</span><span class="status">'+(solved.includes(i)?'✓':i>0&&!solved.includes(i-1)?'·':'›')+'</span></button>').join('');document.querySelectorAll('.stage').forEach(b=>b.onclick=()=>{let i=+b.dataset.i;if(i===0||solved.includes(i-1)||solved.includes(i)){current=i;render()}else{ $('feedback').textContent='Предыдущий документ ещё не восстановлен.'}});$('count').textContent=solved.length+' / '+data.length+' ДОКУМЕНТОВ ВОССТАНОВЛЕНО';$('pct').textContent=Math.round(solved.length/data.length*100)+'%';$('fill').style.width=(solved.length/data.length*100)+'%';$('challenge').innerHTML='<div class="ch-top"><span>DOCUMENT '+s.id+' / '+s.kind+'</span><span>'+(solved.includes(current)?'RECOVERED':'UNRESOLVED')+'</span></div><h3>'+s.title+'</h3><p class="desc">'+s.desc+'</p><div class="artifact"><pre>'+s.body+'</pre><span class="sub">ARCHIVE COPY / TRANSCRIPTION MAY CONTAIN ERRORS</span></div><div class="hint">'+s.hint+'</div><div class="label">ВВЕДИТЕ ОТВЕТ / ANSWER TOKEN</div><div class="answer"><input id="entry" autocomplete="off" spellcheck="false" placeholder="YOUR ANSWER"><button class="submit" id="check">ПРОВЕРИТЬ</button></div><div class="feedback" id="feedback">'+(solved.includes(current)?s.success:'Ответы не чувствительны к регистру. Пробелы по краям игнорируются.')+'</div>';$('check').onclick=check;$('entry').onkeydown=e=>{if(e.key==='Enter')check()};}
-async function check(){ $('feedback').className='feedback'; $('feedback').textContent='Проверка ответов временно закрыта: серверный модуль ещё не подключён. Ответы не хранятся в публичном репозитории.'; }
+async function check(){
+ const input=$('entry'), button=$('check'), feedback=$('feedback');
+ const answer=input.value.trim();
+ if(!answer){feedback.className='feedback bad';feedback.textContent='Введите ответ.';return;}
+ button.disabled=true;button.textContent='ПРОВЕРКА…';feedback.className='feedback';feedback.textContent='Запрос к архивному серверу…';
+ try{
+  const response=await fetch('https://zhxheoayhtwckeulbqyt.supabase.co/functions/v1/check-answer',{
+   method:'POST',
+   headers:{'Content-Type':'application/json','apikey':'sb_publishable_Bpxcz56TtQlsWZdkcdL99w_FYwmpDg-'},
+   body:JSON.stringify({puzzle:data[current].id,answer})
+  });
+  const result=await response.json();
+  if(response.status===429){feedback.className='feedback bad';feedback.textContent='Слишком много попыток. Подождите 10 минут.';}
+  else if(result.ok){
+   if(!solved.includes(current)){solved.push(current);localStorage.setItem('no_solved',JSON.stringify(solved));}
+   feedback.className='feedback ok';feedback.textContent=data[current].success;render();
+  }else if(result.error==='unknown_puzzle'){
+   feedback.className='feedback bad';feedback.textContent='Для этого документа серверный ключ ещё не опубликован: материалы проходят подготовку.';
+  }else if(response.status>=500){
+   feedback.className='feedback bad';feedback.textContent='Архивный сервер временно недоступен. Попробуйте позже.';
+  }else{
+   feedback.className='feedback bad';feedback.textContent='Ответ не совпадает. Проверьте порядок извлечения и источник.';
+  }
+ }catch(e){feedback.className='feedback bad';feedback.textContent='Нет связи с архивным сервером.';}
+ finally{const b=$('check');if(b){b.disabled=false;b.textContent='ПРОВЕРИТЬ';}}
+}
 
 render();
 </script></body></html>
