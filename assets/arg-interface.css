@@ -1,30 +1,33 @@
-/* THE NULL ORDER — PHOSPHOR / OCCULT TERMINAL */
-:root{color-scheme:dark;--void:#000;--panel:#020402;--line:#0b681b;--muted:#42a84d;--paper:#36f04b;--acid:#35ff45;--deep:#071b09}
-html,body{background:#000!important;color:#35ef49!important;font-family:"Courier New",monospace!important;letter-spacing:.015em}
-body{min-height:100vh;background-image:radial-gradient(ellipse at 50% 30%,#061407 0%,#000 68%)!important}
-body:before{content:"THE NULL ORDER  //  SIGNAL RECEIVED  //  OBSERVER UNKNOWN";position:fixed;z-index:90;right:12px;bottom:9px;pointer-events:none;color:#24c938;font:9px/1.4 monospace;letter-spacing:.14em;opacity:.5}
-body:after{content:"";position:fixed;inset:0;z-index:89;pointer-events:none;background:repeating-linear-gradient(0deg,#fff0 0 2px,#39ff4909 3px),radial-gradient(ellipse at center,transparent 55%,#000b);opacity:.62}
+/* THE NULL ORDER — 8-BIT PHOSPHOR INTERFACE */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+:root{color-scheme:dark;--acid:#20ff38;--acid2:#12d92c;--dim:#159b25;--black:#000}
+*{box-sizing:border-box}
+html,body{background:#000!important;color:var(--acid)!important;font-family:'VT323','Courier New',monospace!important;font-size:23px!important;letter-spacing:0!important}
+body{min-height:100vh;background:#000!important;position:relative}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;background:repeating-linear-gradient(0deg,transparent 0 3px,#20ff3809 4px),linear-gradient(90deg,#20ff3805 1px,transparent 1px);background-size:auto,4px 100%;opacity:.6}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:89;box-shadow:inset 0 0 110px #000; background:radial-gradient(ellipse at center,transparent 45%,#000b 100%)}
 main{width:min(920px,100%)!important;position:relative;z-index:1}
-.bar,.panel,.window,.terminal,.card{background:#010301!important;border:1px solid #168b25!important;box-shadow:0 0 18px #00ff2410,inset 0 0 22px #00ff2408!important}
-.bar{color:#3dff51!important;letter-spacing:.13em!important;text-transform:uppercase}
+.bar,.panel,.window,.terminal,.card{background:#000!important;border:2px solid var(--acid2)!important;box-shadow:0 0 12px #00ff241c,inset 0 0 22px #00ff2408!important}
+.bar{color:var(--acid)!important;font:12px 'Press Start 2P',monospace!important;line-height:1.8!important;letter-spacing:0!important;text-transform:uppercase}
 .panel{padding:clamp(16px,3vw,28px)!important}
-.tiny,.status,.foot,.tag,.eyebrow{color:#269c35!important;letter-spacing:.12em!important;text-transform:uppercase}
-.rule{background:linear-gradient(90deg,transparent,#22d63a,transparent)!important;height:1px!important}
-h1,h2,h3{font-weight:700!important;letter-spacing:.07em!important;color:#39ff4e!important;text-transform:uppercase;text-shadow:0 0 10px #16f52a44}
-p{line-height:1.85!important;color:#31dc43}
-a{color:#46ff58!important;text-decoration:none!important;border-bottom:1px dotted #2bbd3a}
+.tiny,.status,.foot,.tag,.eyebrow{color:#18d52e!important;font:15px 'VT323',monospace!important;letter-spacing:.04em!important;text-transform:uppercase}
+.rule{background:var(--acid)!important;height:2px!important;box-shadow:0 0 8px #20ff3855!important}
+h1,h2,h3,.brand-title{font-family:'Press Start 2P',monospace!important;font-weight:400!important;letter-spacing:0!important;color:var(--acid)!important;text-transform:uppercase;text-shadow:2px 2px 0 #087817,0 0 9px #20ff3855!important}
+h1,h2,h3{font-size:clamp(15px,3vw,23px)!important;line-height:1.8!important}
+p{font:clamp(22px,3vw,29px)/1.13 'VT323',monospace!important;color:#27f13c!important;letter-spacing:.015em!important}
+a{color:var(--acid)!important;text-decoration:none!important;border-bottom:1px dotted var(--acid2)}
 a:hover{color:#b4ffba!important;text-shadow:0 0 12px #3cff5b!important}
-input,textarea,select{background:#000!important;color:#4cff5c!important;border:1px solid #168b25!important;padding:13px!important;font:13px monospace!important;box-shadow:inset 0 0 16px #00ff2412!important}
-input:focus,textarea:focus{outline:1px solid #3bff50!important;box-shadow:0 0 0 3px #39ff4a20!important}
-button{background:#031006!important;color:#43ff55!important;border:1px solid #27c83b!important;padding:12px 18px!important;font:11px monospace!important;letter-spacing:.14em!important;text-transform:uppercase;cursor:pointer}
+input,textarea,select{background:#000!important;color:var(--acid)!important;border:2px solid var(--acid2)!important;padding:13px!important;font:22px 'VT323',monospace!important;box-shadow:inset 0 0 16px #00ff2412!important}
+input:focus,textarea:focus{outline:2px solid var(--acid)!important;box-shadow:0 0 0 3px #39ff4a20!important}
+button{background:#001704!important;color:var(--acid)!important;border:2px solid var(--acid)!important;padding:12px 18px!important;font:12px 'Press Start 2P',monospace!important;line-height:1.8!important;letter-spacing:0!important;text-transform:uppercase;cursor:pointer}
 button:hover{border-color:#9aff9e!important;background:#08200b!important;box-shadow:0 0 14px #2aff4433!important}
-img,.puzzle{filter:grayscale(1) contrast(1.2)!important;border:1px solid #168b25!important;background:#000!important}
-.cipher{color:#47ff59!important;text-shadow:0 0 18px #24ff3b55!important;letter-spacing:.3em!important}
+img,.puzzle{filter:grayscale(1) contrast(1.2)!important;border:1px solid var(--acid2)!important;background:#000!important}
+img.brand-mark{filter:none!important;border:0!important;background:transparent!important;display:block;width:min(210px,52vw);height:auto;margin:0 auto 22px;image-rendering:pixelated}
+.brand-title{text-align:center!important;font-size:clamp(18px,4vw,30px)!important;line-height:1.8!important}
+.brand-subtitle{text-align:center!important;color:#20d832!important;font:16px 'VT323',monospace!important;letter-spacing:.15em!important}
+.cipher{color:var(--acid)!important;text-shadow:0 0 18px #24ff3b55!important;letter-spacing:.3em!important}
 .status{min-height:30px!important;padding-top:10px!important}
 .entry{gap:10px!important}
-::selection{background:#35ff49!important;color:#000!important}
-.brand-mark{display:block;width:min(180px,42vw);height:auto;margin:0 auto 18px;filter:drop-shadow(0 0 10px #20ff3844)}
-.brand-title{text-align:center!important;font-size:clamp(25px,6vw,46px)!important;letter-spacing:.12em!important;line-height:1.15!important}
-.brand-subtitle{text-align:center;color:#25a837!important;font-size:11px!important;letter-spacing:.22em!important}
-@media(max-width:600px){main{padding:10px!important}.bar{flex-wrap:wrap;font-size:10px!important}.entry{flex-direction:column}.panel{padding:14px!important}}
+::selection{background:var(--acid)!important;color:#000!important}
+@media(max-width:600px){main{padding:10px!important}.bar{font-size:9px!important;overflow-wrap:anywhere}.entry{flex-direction:column}.panel{padding:14px!important}button{font-size:10px!important}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
