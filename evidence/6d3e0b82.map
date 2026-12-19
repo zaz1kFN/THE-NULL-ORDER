@@ -1,0 +1,20 @@
+N.O. / E-022 / OBJECT 6D3E0B82
+CROSS-DESK CONSTRAINT SHEET
+
+EAST:  K-2 / M-7 / Q-1
+WEST:  K-2 / Q-1 / T-5
+SOUTH: M-7 / T-5 / V-3
+
+RULES
+1. Shared items establish overlap, not shared custody.
+2. An item unique to one desk is an exception, not automatically an error.
+3. The sequence must be read from the three margin notations in desk order EAST, WEST, SOUTH.
+4. The three notations are not complete answers. They are index positions.
+5. The inventory order is K-2, M-7, Q-1, T-5, V-3.
+
+RESEARCH QUESTION
+Which three inventory positions are jointly indicated by the margin notations?
+Report the selected item IDs in desk order, preserving duplicates if any.
+Then explain why this does not prove a transfer between desks.
+
+This sheet is a fictional puzzle specification, not a real-world operational record.
