@@ -172,3 +172,36 @@ figure:after,.frame:after{
  mix-blend-mode:multiply;opacity:.72;
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+
+/* READABILITY CORRECTION — retain the degraded archive look without burying content */
+body{
+ filter:none!important;
+ background-color:#111012!important;
+ background-image:
+  radial-gradient(ellipse at 50% 28%,#302126 0,transparent 58%),
+  linear-gradient(180deg,#171416 0%,#100e10 58%,#0b0a0b 100%)!important;
+}
+body:after{opacity:.18!important}
+html:before{opacity:.09!important}
+.wrap,main{filter:none!important}
+h1,h2,h3{color:#eee3dc!important;text-shadow:0 0 16px #c34a4a22!important}
+p,li,.intro,.desc,.network-intro{color:#c4b8b2!important}
+a{color:#ef777b!important;text-shadow:none!important}
+.signal,.eyebrow,.tag,small,.node-arrow,.node-num{color:#f08083!important}
+.panel,.node-link,.artifact{
+ color:#e4d8d2!important;
+ border-color:#67434a!important;
+ background:linear-gradient(145deg,#282024f5,#191619f8)!important;
+ box-shadow:0 10px 32px #0008,inset 0 1px #ffffff0b!important;
+}
+.panel:before,.node-link:before{opacity:.72!important;background:#d34a54!important}
+.panel:hover,.node-link:hover{border-color:#b56a70!important;background:linear-gradient(145deg,#34262b,#20191d)!important}
+.artifact pre,pre{color:#eee1da!important}
+.artifact .sub,.stage{color:#c1aeb0!important}
+.rule,.track{background:#604148!important}
+.stamp{opacity:.85!important}
+.answer input{background:#171416!important;color:#fff!important;border-color:#80535a!important}
+.footer,footer{color:#b6a2a1!important;border-color:#67434a!important}
+.art,.frame img,img.visual-evidence{filter:brightness(.62) contrast(1.12) grayscale(.35) sepia(.18) saturate(.72) blur(.2px)!important}
+figure:after,.frame:after{opacity:.38!important}
