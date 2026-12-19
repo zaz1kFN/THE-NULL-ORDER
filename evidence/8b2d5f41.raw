@@ -1,0 +1,14 @@
+E-024 / HANDOFF REGISTER
+Transcribed from a damaged narrow strip.
+
+handoff,slot,condition
+01,02,received
+02,01,received
+03,06,carbon duplicate
+04,03,received
+05,04,received
+06,05,received
+
+MARGIN
+The carbon duplicate was inserted after the first transcription.
+The handoff number is sequence, not time.
