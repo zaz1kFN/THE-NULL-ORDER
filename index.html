@@ -2,19 +2,19 @@
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#000;color:#ddd;font:14px/1.7 "Courier New",monospace}body{padding:18px}main{width:min(780px,100%);margin:6vh auto}.bar,.panel{border:2px solid #777;border-color:#aaa #333 #333 #aaa;background:#050505;padding:18px}.bar{padding:6px 10px;font-size:11px;display:flex;justify-content:space-between}.panel{margin-top:14px}.tiny{font-size:10px;color:#888;letter-spacing:.08em}.rule{height:1px;background:#555;margin:17px 0}.entry{display:flex;gap:8px;margin-top:16px}.entry input{flex:1;min-width:0;background:#000;color:#fff;border:2px solid #777;border-color:#333 #aaa #aaa #333;padding:12px;font:14px "Courier New"}.entry button{background:#111;color:#fff;border:2px solid #888;border-color:#aaa #333 #333 #aaa;padding:10px 16px;font:12px "Courier New";cursor:pointer}.status{color:#aaa;font-size:11px;min-height:24px;margin-top:10px}.data{font-size:13px;line-height:2;white-space:pre-wrap;overflow-wrap:anywhere;color:#eee}.foot{font-size:10px;color:#666;margin-top:16px;display:flex;justify-content:space-between}@media(max-width:520px){body{padding:10px}.panel{padding:13px}.entry{flex-direction:column}.entry button{min-height:42px}}
 </style><link rel="stylesheet" href="assets/cmd95.css"><script>document.documentElement.style.visibility="hidden";</script></head><body><main><div class="bar"><span>UNKNOWN PROCESS</span><span>SESSION 000 / RECOVERY</span></div>
 <section class="panel" id="intro"><div class="tiny">THE NULL ORDER / EXPERIMENT 000</div><div class="rule"></div><h2 style="font-weight:normal;letter-spacing:.2em;text-align:center">THE NULL ORDER</h2><p>Не всё, что скрыто, должно быть найдено.</p><p class="tiny">A SEQUENTIAL EXPERIMENT / 15 RECORDS / ONE VALID TRACE</p><div class="rule"></div><p>Первичный архив повреждён. Часть строк подменена. Не доверяйте буквам — доверяйте контрольным полям.</p><button id="begin">MOUNT ARCHIVE</button><div class="status">AWAITING INITIALIZATION</div></section>
-<section class="panel" id="puzzle" hidden><div class="tiny">DISK IMAGE / BLOCK 000 / READ ONLY</div><div class="rule"></div><p>Каждая запись имеет формат <b>A B C : X</b>. Значения A, B и C — шестнадцатеричные нибблы. X — символ, извлечённый из повреждённого сектора.</p><p class="data">01 | 5 3 6 : I
-02 | 0 6 6 : E
+<section class="panel" id="puzzle" hidden><div class="tiny">DISK IMAGE / BLOCK 000 / READ ONLY</div><div class="rule"></div><p>Каждая запись имеет формат <b>A B C : X</b>. Значения A, B и C — шестнадцатеричные нибблы. X — символ, извлечённый из повреждённого сектора.</p><p class="data">01 | 5 3 6 : P
+02 | 0 6 6 : A
 03 | 0 6 4 : X
 04 | 5 9 8 : X
-05 | D 8 5 : S
+05 | D 8 5 : L
 06 | E 4 8 : Q
-07 | 5 C 9 : T
-08 | 0 E E : A
+07 | 5 C 9 : I
+08 | 0 E E : M
 09 | 6 5 1 : V
 10 | 5 2 5 : K
-11 | 7 1 6 : L
+11 | 7 1 6 : P
 12 | 3 7 4 : S
-13 | 7 C B : P
-14 | 8 B 3 : P
-15 | B F 4 : M</p><div class="rule"></div><p>Контрольное поле C должно быть результатом побитового XOR первых двух значений: <b>A XOR B = C</b>. Отбросьте записи с неверной контрольной суммой. Оставшиеся символы прочитайте по возрастанию номера сектора. Получится слово, обозначающее текст, написанный поверх более раннего текста.</p><p class="tiny">NO CLOCK / DO NOT REPAIR THE ORIGINAL</p><div class="entry"><input id="answer" autocomplete="off" spellcheck="false" placeholder="RECOVERED WORD"><button id="send">VERIFY</button></div><div class="status" id="status">ARCHIVE NOT VERIFIED</div></section><div class="foot"><span>000 / KEEP THE ORIGINAL</span><span>NO TIME LIMIT</span></div></main>
+13 | 7 C B : E
+14 | 8 B 3 : S
+15 | B F 4 : T</p><div class="rule"></div><p>Контрольное поле C должно быть результатом побитового XOR первых двух значений: <b>A XOR B = C</b>. Отбросьте записи с неверной контрольной суммой. Оставшиеся символы прочитайте по возрастанию номера сектора. Получится слово, обозначающее текст, написанный поверх более раннего текста.</p><p class="tiny">NO CLOCK / DO NOT REPAIR THE ORIGINAL</p><div class="entry"><input id="answer" autocomplete="off" spellcheck="false" placeholder="RECOVERED WORD"><button id="send">VERIFY</button></div><div class="status" id="status">ARCHIVE NOT VERIFIED</div></section><div class="foot"><span>000 / KEEP THE ORIGINAL</span><span>NO TIME LIMIT</span></div></main>
 <script>(()=>{const i=document.getElementById("answer"),s=document.getElementById("status");document.getElementById("begin").onclick=()=>{document.getElementById("intro").hidden=true;document.getElementById("puzzle").hidden=false;i.focus()};function check(){if(i.value.trim().toUpperCase()==="PALIMPSEST"){sessionStorage.setItem("no_000_pass","1");location.href="network/7f2a91c4.html"}else{s.textContent="REJECTED / CHECK THE CONTROL NIBBLES";i.select()}}document.getElementById("send").onclick=check;i.onkeydown=e=>{if(e.key==="Enter")check()}})();</script><script src="assets/lockout.js"></script></body></html>
