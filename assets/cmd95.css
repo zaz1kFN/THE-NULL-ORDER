@@ -1,0 +1,22 @@
+/* THE NULL ORDER / DOS-WIN95 monochrome terminal skin */
+:root{color-scheme:dark;--bg:#000;--fg:#e5e5e5;--dim:#999;--edge:#777;--edge-hi:#aaa;--edge-lo:#333}
+html{background:#000!important;color:#e5e5e5!important}
+html,body{background:#000!important;color:#e5e5e5!important;font-family:"Lucida Console","Courier New",monospace!important;font-size:13px!important;letter-spacing:0!important}
+body{min-height:100vh!important;box-shadow:none!important;text-shadow:none!important}
+*{box-shadow:none!important;text-shadow:none!important;scrollbar-color:#777 #000!important}
+*:not(svg):not(path){border-radius:0!important}
+a,a:visited{color:#ddd!important;text-decoration:underline!important}
+a:hover{background:#ddd!important;color:#000!important}
+header,nav,main,section,article,aside,footer,form,fieldset,pre,code,table,details,.panel,.window,.terminal,.card,.box,.container,.content,.modal,.dialog,.bar{background-color:#000!important;color:#e5e5e5!important}
+.panel,.window,.terminal,.card,.box,.modal,.dialog,fieldset,pre,table{border:1px solid #777!important}
+.bar,header,.titlebar{border:1px solid #777!important;background:#111!important;color:#eee!important}
+h1,h2,h3,h4,h5,h6,p,li,td,th,label,small,strong,em,span,div{ text-shadow:none!important}
+input,textarea,select{background:#000!important;color:#eee!important;border:1px solid #999!important;border-radius:0!important;outline:none!important;font:13px "Lucida Console","Courier New",monospace!important;box-shadow:inset 1px 1px #333!important}
+input:focus,textarea:focus,select:focus{outline:1px dotted #eee!important;outline-offset:2px!important}
+button,input[type=button],input[type=submit]{background:#c0c0c0!important;color:#000!important;border:2px outset #eee!important;border-radius:0!important;padding:4px 12px!important;font:13px "Lucida Console","Courier New",monospace!important;box-shadow:none!important;cursor:pointer!important}
+button:active,input[type=button]:active,input[type=submit]:active{border-style:inset!important}
+button:disabled,input:disabled{opacity:.45!important;cursor:default!important}
+hr{border:0!important;border-top:1px solid #666!important}
+img{filter:grayscale(1) contrast(1.08)!important}
+::selection{background:#ddd!important;color:#000!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
