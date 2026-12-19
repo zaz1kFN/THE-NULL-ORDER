@@ -1,0 +1,71 @@
+/* THE NULL ORDER — AFTERIMAGE VISUAL SYSTEM
+   Charcoal interview-room / red CRT interference / restrained analog decay.
+   No flashing, no autoplay audio. */
+:root{
+ --bg:#070607;--panel:#100b0c;--line:#492126;--paper:#e0d5d1;--ink:#d8cecb;
+ --muted:#9a8585;--acid:#e13b43;--red:#ed2835;--accent:#e34a50;
+ --signal:#ff3944;--ghost:#b77a7b;
+}
+html{background:#050405!important;scroll-behavior:smooth}
+body{
+ color:var(--paper)!important;
+ background-color:#070607!important;
+ background-image:
+  radial-gradient(ellipse at 50% 38%,#3b171b55 0,transparent 48%),
+  radial-gradient(ellipse at 50% 100%,#1b0b0d 0,transparent 58%),
+  linear-gradient(90deg,#050405 0%,#100a0b 48%,#050405 100%)!important;
+}
+body:before{
+ content:"LINE OPEN  /  SOURCE NOT VERIFIED"!important;
+ position:fixed;z-index:31;pointer-events:none;right:17px;bottom:11px;
+ color:#f0444c!important;font:9px/1.4 ui-monospace,monospace!important;
+ letter-spacing:.2em;opacity:.38!important;text-shadow:0 0 12px #f00;
+ animation:afterimageBreath 17s ease-in-out infinite!important;
+}
+body:after{
+ content:"";position:fixed;inset:0;z-index:30;pointer-events:none;
+ opacity:.24!important;mix-blend-mode:screen;
+ background:
+  repeating-linear-gradient(0deg,transparent 0 2px,#e52c3510 3px,#00000022 4px),
+  linear-gradient(90deg,#0008 0%,transparent 12%,transparent 88%,#0009 100%),
+  radial-gradient(ellipse at center,transparent 42%,#000 100%);
+}
+@keyframes afterimageBreath{0%,100%{opacity:.22}47%{opacity:.42}53%{opacity:.25}}
+::selection{background:#b91f2c!important;color:#fff!important}
+a{color:#ed555d!important;text-decoration:none}
+a:hover{color:#fff!important;text-shadow:0 0 12px #f33!important}
+header,.top{border-color:#54252a!important;color:#a78d8e!important}
+.signal,.eyebrow,.tag,small,.node-arrow,.node-num{color:#ef555d!important}
+h1,h2,h3{color:#e7d8d5!important;text-shadow:0 0 22px #ef263018}
+h1 span{color:#ef3945!important}
+.panel,.node-link,.artifact{
+ color:var(--paper)!important;border-color:#4b252a!important;
+ background:linear-gradient(145deg,#180e10ed,#0b0809f5)!important;
+ box-shadow:0 14px 42px #0009,inset 0 1px #ffb0b008!important;
+}
+.panel:before,.node-link:before{background:#ed3946!important}
+.panel:hover,.node-link:hover{border-color:#a53a43!important;box-shadow:0 12px 45px #000b,0 0 25px #e22b3519!important}
+p,li,.intro,.desc,.network-intro{color:#c0aeaa!important}
+.stamp{border-color:#a82a35!important;color:#ff6b70!important;background:#3a0d1226}
+.art{filter:grayscale(.55) sepia(.35) hue-rotate(300deg) saturate(2.2) drop-shadow(0 0 25px #d21e2c22)!important}
+.rule,.track{background:#432126!important}
+.fill{background:#ec3945!important}
+.stage{color:#b29c9b!important}
+.stage:hover,.stage.active{background:#2b1115!important;border-color:#743039!important;color:#fff!important}
+.stage.done .n{color:#ff5961!important}
+.artifact{border-color:#733039!important;background:linear-gradient(135deg,#170b0d,#090708)!important}
+.artifact:before{color:#bd6a70!important}
+.artifact pre,pre{color:#e2d3d0!important}
+.artifact .sub{color:#a27e80!important}
+.hint{border-color:#ed3945!important;color:#c6a9a8!important}
+.answer input{background:#080607!important;border-color:#613037!important;color:#f0dfdc!important}
+.answer input:focus{border-color:#ef424c!important;box-shadow:0 0 0 2px #ed394522}
+button.submit{background:#bd2632!important;border-color:#e3454e!important;color:#fff!important}
+button.submit:hover{background:#e03b46!important}
+.feedback{color:#b89e9e!important}.ok{color:#ff777d!important}.bad{color:#ff555e!important}
+.footer,footer{border-color:#54252a!important;color:#a08385!important}
+.node-link{background-image:linear-gradient(135deg,#1b0d10,#090708)!important}
+.network-grid .node-link:nth-child(3n),.network-grid .node-link:nth-child(4n){background-image:linear-gradient(135deg,#1a0d10,#090708)!important;border-color:#4b252a!important}
+.top .signal{color:#ff535c!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+@media(max-width:600px){body:before{right:9px;bottom:7px;font-size:8px;opacity:.25!important}}
