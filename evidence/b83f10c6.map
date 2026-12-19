@@ -1,0 +1,19 @@
+E-021 / CROSS-REFERENCE MAP
+This map is an index of questions, not a solution.
+
+C-04 -> E-017 / 4d8a0f71.bin
+C-04 -> E-020 / 6e20a91f.bin
+17-04 -> E-018 / 8c31d5a0.dat
+M. -> E-019 / a5d19307.m
+
+LINK TYPES TO TEST
+SAME_LABEL
+SAME_OBJECT
+COPY_RELATION
+LATER_INDEX_REFERENCE
+
+A matching label supports only SAME_LABEL until another source supports a stronger edge.
+
+UNRESOLVED
+The relationship between witness "M." and the editor of register revision r2 is unknown.
+Do not merge these identities.
