@@ -536,3 +536,79 @@ a:hover{color:#800000!important;background:transparent!important}
  button.submit{width:100%!important}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+
+/* BLACK WINDOWS 95 / CICADA MODE — monochrome desktop archive */
+:root{
+ color-scheme:dark!important;
+ --bg:#000!important;--panel:#080808!important;--line:#777!important;
+ --paper:#f2f2f2!important;--ink:#f2f2f2!important;--muted:#aaa!important;
+ --acid:#fff!important;--red:#ddd!important;--accent:#fff!important;
+}
+html,body{
+ background:#000!important;background-image:none!important;
+ color:#eee!important;font-family:Tahoma,"MS Sans Serif",Arial,sans-serif!important;
+}
+.wrap{background:#050505!important;border-color:#777 #222 #222 #777!important}
+.top{
+ background:#000!important;color:#fff!important;
+ border:1px solid!important;border-color:#888 #333 #333 #888!important;
+}
+.top *,.top .signal{color:#fff!important}
+.hero,.network,.footer,footer{background:#000!important;color:#eee!important}
+.hero h1,.hero h1 span,.heading h2,.challenge h3,.node-link strong{color:#fff!important}
+.eyebrow,.label,.node-num,.node-arrow,.heading p,.ch-top,.meta,.small,
+.intro,.network-intro,.desc,p,li{color:#ccc!important}
+.rule{background:#666!important;border-color:#222!important}
+.panel,.challenge{
+ background:#090909!important;color:#eee!important;
+ border:2px solid!important;border-color:#888 #292929 #292929 #888!important;
+}
+.stage{
+ background:#080808!important;color:#ddd!important;
+ border:1px solid!important;border-color:#777 #333 #333 #777!important;
+}
+.stage:hover,.stage.active{
+ background:#222!important;color:#fff!important;border-color:#fff!important;
+}
+.stage.done .n,.status{color:#fff!important}
+.artifact{
+ background:#000!important;color:#eee!important;
+ border:2px solid!important;border-color:#333 #888 #888 #333!important;
+}
+.artifact pre,.artifact pre *{color:#eee!important;background:transparent!important}
+.artifact .sub{color:#aaa!important}
+.hint{border-left:3px solid #fff!important;color:#ccc!important}
+.answer input{
+ background:#000!important;color:#fff!important;
+ border:2px solid!important;border-color:#333 #888 #888 #333!important;
+}
+button.submit{
+ background:#111!important;color:#fff!important;
+ border:2px solid!important;border-color:#888 #222 #222 #888!important;
+}
+button.submit:hover{background:#292929!important}
+button.submit:active{border-color:#222 #888 #888 #222!important}
+.feedback,.ok,.bad{color:#fff!important}
+.node-link{
+ background:#050505!important;color:#fff!important;
+ border:1px solid!important;border-color:#777 #333 #333 #777!important;
+}
+.node-link:hover{background:#181818!important;border-color:#fff!important;color:#fff!important}
+.node-link:hover strong,.node-link:hover .node-num,.node-link:hover .node-arrow{color:#fff!important}
+.node-link img,.frame img,.shot img,img.visual-evidence{
+ background:#000!important;border:1px solid #777!important;
+ filter:grayscale(1) contrast(1.2) brightness(1.08)!important;
+}
+.frame,.shot,figure{background:#000!important;border-color:#555!important}
+.stamp{
+ background:#000!important;color:#fff!important;border:1px solid #aaa!important;
+}
+.meta b{color:#fff!important}
+.footer,footer{border-color:#666!important;color:#aaa!important}
+a,a:visited{color:#fff!important}
+a:hover{color:#fff!important;background:#222!important}
+::selection{background:#fff!important;color:#000!important}
+@media(min-width:721px){
+ .hero{background:#000!important}
+}
