@@ -11,22 +11,16 @@
 <div class="noise">13&nbsp; 01&nbsp; 18&nbsp; 07&nbsp; 09&nbsp; 14</div>
 <p class="prompt">Шесть значений. Один порядок чтения. Никаких разделителей, кроме тех, что уже присутствуют.</p>
 <div class="rule"></div>
-<div class="tiny">NEXT TRANSMISSION WINDOW</div>
-<div class="timer" id="timer">02:00</div>
-<p class="tiny" id="wait">Приём закрыт.</p>
-<div class="entry"><input id="answer" autocomplete="off" spellcheck="false" placeholder="..." disabled><button id="send" disabled>TRANSMIT</button></div>
+<div class="tiny">TRANSMISSION WINDOW / OPEN</div>
+<p class="tiny">Приём открыт. Время на решение не ограничено.</p>
+<div class="entry"><input id="answer" autocomplete="off" spellcheck="false" placeholder="..."><button id="send">TRANSMIT</button></div>
 <div class="status" id="status">NO CARRIER</div>
 </section>
-<div class="foot"><span>000 / KEEP THE ORIGINAL</span><span>LOCAL CLOCK ACTIVE</span></div>
+<div class="foot"><span>000 / KEEP THE ORIGINAL</span><span>NO TIME LIMIT</span></div>
 </main>
 <script>
-(()=>{
-const KEY="no_000_started";const duration=120000;
-let start=Number(localStorage.getItem(KEY));
-if(!Number.isFinite(start)||start<=0){start=Date.now();localStorage.setItem(KEY,String(start))}
-const timer=document.getElementById("timer"),wait=document.getElementById("wait"),input=document.getElementById("answer"),send=document.getElementById("send"),status=document.getElementById("status");
-function tick(){const left=Math.max(0,duration-(Date.now()-start));const s=Math.ceil(left/1000);timer.textContent=String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");if(left===0){input.disabled=false;send.disabled=false;wait.textContent="Окно открыто.";status.textContent="CARRIER PRESENT";}else{setTimeout(tick,250)}}tick();
-function check(){if(input.disabled)return;const value=input.value.trim().toUpperCase();if(value==="MARGIN"){sessionStorage.setItem("no_000_pass","1");location.href="network/7f2a91c4.html"}else{status.textContent="REJECTED / "+(value?"VALUE DOES NOT MATCH":"EMPTY TRANSMISSION");input.select()}}
-send.addEventListener("click",check);input.addEventListener("keydown",e=>{if(e.key==="Enter")check()});
+(()=>{const input=document.getElementById("answer"),status=document.getElementById("status");
+function check(){const value=input.value.trim().toUpperCase();if(value==="MARGIN"){sessionStorage.setItem("no_000_pass","1");location.href="network/7f2a91c4.html"}else{status.textContent="REJECTED / "+(value?"VALUE DOES NOT MATCH":"EMPTY TRANSMISSION");input.select()}}
+document.getElementById("send").addEventListener("click",check);input.addEventListener("keydown",e=>{if(e.key==="Enter")check()});
 })();
 </script></body></html>
