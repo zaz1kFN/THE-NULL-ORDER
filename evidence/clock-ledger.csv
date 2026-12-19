@@ -1,9 +1,0 @@
-record_id,printed_time,zone_note,desk,dispatch_ref,condition
-C-01,2026-04-12 08:14,UTC+02:00,North desk,D17-4C,original
-C-02,2026-04-12 06:21,UTC+00:00,Relay desk,D17-4C,carbon copy
-C-03,2026-04-12 09:02,UTC+03:00,Index desk,K-04,transcribed
-C-04,2026-04-12 07:46,UTC+00:00,Relay desk,M-11,original
-C-05,2026-04-12 10:11,UTC+03:00,North desk,T-09,corrected
-C-06,2026-04-12 08:39,UTC+02:00,Index desk,D17-4C,late entry
-C-07,2026-04-12 06:33,UTC+00:00,Relay desk,K-04,carbon copy
-C-08,2026-04-12 09:28,UTC+03:00,Relay desk,D17-4C,duplicate
