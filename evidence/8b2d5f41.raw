@@ -5,8 +5,8 @@ handoff,slot,condition
 01,02,received
 02,01,received
 03,06,carbon duplicate
-04,03,received
-05,04,received
+04,04,received
+05,03,received
 06,05,received
 
 MARGIN
