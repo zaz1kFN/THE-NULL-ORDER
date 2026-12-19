@@ -1,0 +1,22 @@
+PROVENANCE GRAPH SPECIFICATION / E-020
+
+Create a directed graph. Nodes are source records, not inferred events.
+Edges must be labelled with one of:
+COPY_OF
+CITES
+AMENDS
+DERIVED_FROM
+POSSIBLY_SAME_AS
+
+Rules:
+- Never use POSSIBLY_SAME_AS as if it were proof of identity.
+- Mark every edge that depends on an unsigned note.
+- Keep the original record ID visible.
+- Include at least one unresolved branch.
+
+Cross-packet inputs:
+E-017: 4d8a0f71.bin, 91c2e6a4.raw, 0b73d9f2.obj
+E-018: 2e94b1c7.seg, 8c31d5a0.dat, 5a07f2e9.frag
+E-019: 73b0a9d1.q, 1f6c82e4.r, a5d19307.m
+
+The graph is a reasoning artefact. Its edges must be justified by cited text.
