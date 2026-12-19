@@ -10,7 +10,7 @@
 <text x="175" y="429">12</text><text x="385" y="429">05</text><text x="595" y="429">21</text><text x="805" y="429">09</text><text x="1015" y="429">04</text><text x="1225" y="429">02</text>
 <text x="175" y="497">03</text><text x="385" y="497">17</text><text x="595" y="497">08</text><text x="805" y="497">14</text><text x="1015" y="497">06</text><text x="1225" y="497">20</text>
 </g>
-<g fill="#777" font-family="monospace" font-size="13"><text x="70" y="555">ROW 01 = REGISTER / READ LEFT TO RIGHT</text><text x="280" y="555">A</text><text x="490" y="555">B</text><text x="700" y="555">C</text><text x="910" y="555">D</text><text x="1120" y="555">E</text><text x="70" y="590">COLUMN TRACE / REPEATING REGISTER / FIRST FIVE CELLS ONLY</text></g>
+<g fill="#777" font-family="monospace" font-size="13"><text x="70" y="555">ROW 01 = REGISTER / READ LEFT TO RIGHT</text><text x="70" y="590">TAKE THE FIRST FIVE CELLS / REPEAT AFTER CELL FIVE</text></g>
 <path d="M60 620H1340" stroke="#555"/>
 <g fill="#ddd" font-family="monospace" font-size="26" text-anchor="middle"><text x="300" y="700" letter-spacing="13">MPKSB</text></g>
 <g fill="#999" font-family="monospace" font-size="15"><text x="70" y="770">ALPHABET: A=00 ... Z=25</text><text x="70" y="804">SUBTRACT THE REGISTER STREAM FROM THE CARRIER</text><text x="70" y="838">REGISTER REPEATS AFTER ITS LAST CELL</text></g>
