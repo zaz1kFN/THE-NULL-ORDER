@@ -224,3 +224,66 @@ a{color:#ff9295!important}
 .answer input{background:#211d20!important;color:#fff!important;border-color:#a2767e!important}
 button.submit{background:#bd3945!important}
 .footer,footer{color:#d2c0bd!important}
+
+/* MONOCHROME TERMINAL MODE — clean white command-line archive */
+:root{
+ --bg:#ffffff;--panel:#ffffff;--line:#c8c8c8;--paper:#111111;--ink:#111111;
+ --muted:#555555;--acid:#111111;--red:#111111;--accent:#111111;
+ --signal:#111111;--ghost:#666666;
+ color-scheme:light;
+}
+html,body{
+ background:#fff!important;
+ color:#111!important;
+ filter:none!important;
+}
+body{
+ background-image:none!important;
+ font-family:"Courier New",Courier,monospace!important;
+}
+body:before,body:after,html:before,html:after{
+ content:none!important;display:none!important;animation:none!important;
+}
+*,*:before,*:after{
+ text-shadow:none!important;
+ box-shadow:none!important;
+}
+h1,h2,h3,h4,p,li,small,label,span,div,section,article{
+ text-shadow:none!important;
+}
+h1,h2,h3{color:#000!important;font-family:"Courier New",Courier,monospace!important;font-weight:700!important}
+p,li,.intro,.desc,.network-intro{color:#222!important}
+a,.signal,.eyebrow,.tag,small,.node-arrow,.node-num,.top .signal{
+ color:#111!important;text-decoration:underline!important;
+}
+header,.top,.footer,footer{
+ background:#fff!important;border-color:#aaa!important;color:#333!important;
+}
+.panel,.node-link,.artifact,.stage{
+ color:#111!important;
+ background:#fff!important;
+ border:1px solid #aaa!important;
+ border-radius:0!important;
+}
+.panel:before,.node-link:before{display:none!important}
+.panel:hover,.node-link:hover,.stage:hover,.stage.active{
+ background:#f2f2f2!important;border-color:#111!important;color:#000!important;
+}
+.artifact pre,pre,.artifact .sub,.stage{color:#222!important}
+.stamp{color:#111!important;border:1px solid #777!important;background:#fff!important;opacity:1!important}
+.rule,.track{background:#bbb!important}
+.fill{background:#111!important}
+.answer input{
+ background:#fff!important;color:#111!important;border:1px solid #777!important;
+ border-radius:0!important;
+}
+button.submit{
+ color:#fff!important;background:#111!important;border:1px solid #111!important;
+ border-radius:0!important;
+}
+button.submit:hover{background:#444!important}
+.feedback,.ok,.bad{color:#111!important}
+.art,.frame img,img.visual-evidence{
+ filter:grayscale(1) contrast(1.05) brightness(1)!important;
+}
+figure:after,.frame:after{display:none!important}
