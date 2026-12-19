@@ -1,11 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
-<rect width="1200" height="620" fill="#030303"/><rect x="24" y="24" width="1152" height="572" fill="none" stroke="#777" stroke-width="2"/>
-<g fill="#aaa" font-family="monospace"><text x="60" y="78" font-size="23">PACKET DUMP / SECTOR 009 / DAMAGED COPY</text><text x="60" y="118" font-size="15">BYTE STREAM / BASE 2 / CHECKSUM REGISTER</text></g>
-<path d="M60 145H1140" stroke="#666"/>
-<g fill="#ddd" font-family="monospace" font-size="40" letter-spacing="8">
-<text x="100" y="250">00010011</text><text x="100" y="350">00100111</text><text x="100" y="450">00001011</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<rect width="1400" height="900" fill="#030303"/><rect x="24" y="24" width="1352" height="852" fill="none" stroke="#777" stroke-width="2"/>
+<g fill="#aaa" font-family="monospace"><text x="60" y="76" font-size="24">PACKET DUMP / SECTOR 009 / MIRROR COPY</text><text x="60" y="114" font-size="14">BIT ORDER: MSB FIRST // REASSEMBLE BEFORE CHECKSUM</text></g>
+<path d="M60 145H1340" stroke="#666"/>
+<g fill="#777" font-family="monospace" font-size="14"><text x="90" y="195">FRAME</text><text x="250" y="195">BYTE STREAM</text><text x="870" y="195">PARITY</text><text x="1080" y="195">STATUS</text></g>
+<g fill="#ddd" font-family="monospace" font-size="29" letter-spacing="5">
+<text x="95" y="285">A</text><text x="250" y="285">00010011</text><text x="870" y="285">0</text><text x="1080" y="285">VALID</text>
+<text x="95" y="385">B</text><text x="250" y="385">11111111</text><text x="870" y="385">1</text><text x="1080" y="385">MIRROR</text>
+<text x="95" y="485">C</text><text x="250" y="485">00100111</text><text x="870" y="485">0</text><text x="1080" y="485">VALID</text>
+<text x="95" y="585">D</text><text x="250" y="585">00001011</text><text x="870" y="585">0</text><text x="1080" y="585">VALID</text>
+<text x="95" y="685">E</text><text x="250" y="685">00010000</text><text x="870" y="685">1</text><text x="1080" y="685">MIRROR</text>
 </g>
-<g fill="#777" font-family="monospace" font-size="16"><text x="760" y="250">BYTE A</text><text x="760" y="350">BYTE B</text><text x="760" y="450">BYTE C</text><text x="60" y="535">ACCUMULATOR: MOD 256 / REPORT IN HEXADECIMAL</text></g>
-<g stroke="#333"><path d="M60 275H1140M60 375H1140M60 475H1140"/></g>
-<g opacity=".18" stroke="#aaa"><path d="M0 0H1200M0 34H1200M0 68H1200M0 102H1200M0 136H1200M0 170H1200M0 204H1200M0 238H1200M0 272H1200M0 306H1200M0 340H1200M0 374H1200M0 408H1200M0 442H1200M0 476H1200M0 510H1200M0 544H1200M0 578H1200"/></g>
+<g stroke="#333"><path d="M60 310H1340M60 410H1340M60 510H1340M60 610H1340M60 710H1340"/></g>
+<g fill="#999" font-family="monospace" font-size="15"><text x="60" y="770">KEEP ONLY EVEN-PARITY FRAMES MARKED VALID.</text><text x="60" y="804">ADD THE RECOVERED BYTES MODULO 256.</text><text x="60" y="838">REPORT THE RESULT IN TWO-DIGIT HEXADECIMAL.</text></g>
+<g opacity=".13" stroke="#aaa"><path d="M0 0H1400M0 36H1400M0 72H1400M0 108H1400M0 144H1400M0 180H1400M0 216H1400M0 252H1400M0 288H1400M0 324H1400M0 360H1400M0 396H1400M0 432H1400M0 468H1400M0 504H1400M0 540H1400M0 576H1400M0 612H1400M0 648H1400M0 684H1400M0 720H1400M0 756H1400M0 792H1400M0 828H1400M0 864H1400"/></g>
 </svg>
