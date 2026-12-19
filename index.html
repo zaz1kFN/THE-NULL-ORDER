@@ -1,38 +1,20 @@
-<!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000"><title>untitled / 000</title>
-<style>
-[hidden]{display:none!important}*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#000;color:#eee;font:14px/1.65 "Courier New",monospace}body{padding:24px}main{width:min(720px,100%);margin:7vh auto}.bar{border:2px solid #777;border-color:#aaa #333 #333 #aaa;padding:5px 9px;background:#080808;font-size:12px;display:flex;justify-content:space-between}.window{margin-top:16px;border:2px solid #777;border-color:#aaa #333 #333 #aaa;background:#050505;padding:22px}.tiny{color:#999;font-size:11px}.noise{font-size:clamp(20px,4vw,31px);letter-spacing:.24em;line-height:2.1;text-align:center;padding:30px 8px;color:#fff;overflow-wrap:anywhere}.rule{height:1px;background:#555;margin:20px 0}.timer{font-size:26px;letter-spacing:.12em;text-align:center;margin:15px 0}.prompt{color:#bbb;margin:16px 0}.entry{display:flex;gap:8px;margin-top:18px}.entry input{min-width:0;flex:1;background:#000;color:#fff;border:2px solid #777;border-color:#333 #aaa #aaa #333;padding:12px;font:14px "Courier New"}.entry button{background:#111;color:#fff;border:2px solid #888;border-color:#aaa #333 #333 #aaa;padding:10px 16px;font:12px "Courier New";cursor:pointer}.entry button:active{border-color:#333 #aaa #aaa #333}.entry button:disabled,.entry input:disabled{opacity:.35;cursor:not-allowed}.status{min-height:24px;color:#aaa;font-size:11px;margin-top:12px}.foot{margin-top:18px;color:#777;font-size:10px;display:flex;justify-content:space-between}@media(max-width:520px){body{padding:12px}.window{padding:15px}.entry{flex-direction:column}.entry button{min-height:42px}}
-</style><link rel="stylesheet" href="assets/cmd95.css"><script>document.documentElement.style.visibility="hidden";</script></head><body><main>
-<div class="bar"><span>UNKNOWN PROCESS</span><span>SESSION 000</span></div>
-<section class="window intro" id="intro">
-<div class="tiny">THE NULL ORDER / EXPERIMENT 000</div>
-<div class="rule"></div>
-<div class="noise">THE NULL ORDER</div>
-<p class="prompt">Не всё, что скрыто, должно быть найдено.</p>
-<p class="tiny">A SEQUENTIAL EXPERIMENT / 10 NODES / ONE ROUTE</p>
-<div class="rule"></div>
-<p class="tiny">Не открывайте следующие узлы напрямую. Каждый следующий этап становится доступен только после правильного ответа.</p>
-<div class="entry"><button id="begin" type="button">BEGIN EXPERIMENT</button></div>
-<div class="status">AWAITING INITIALIZATION</div>
-</section>
-<section class="window" id="puzzle" hidden>
-<div class="tiny">INPUT STREAM: 0x00 / SOURCE NOT FOUND</div>
-<div class="rule"></div>
-<p class="tiny">18 / 15 / 18 / 18 / 09 / 13</p>
-<div class="noise">18&nbsp; 15&nbsp; 18&nbsp; 18&nbsp; 09&nbsp; 13</div>
-<p class="prompt">Запись сделана задом наперёд. Сначала восстановите направление последовательности, затем примените нумерацию латинского алфавита: A=1 ... Z=26. Не переставляйте цифры внутри пар.</p>
-<div class="rule"></div>
-<div class="tiny">TRANSMISSION WINDOW / OPEN</div>
-<p class="tiny">Приём открыт. Время на решение не ограничено.</p>
-<div class="entry"><input id="answer" autocomplete="off" spellcheck="false" placeholder="..."><button id="send">TRANSMIT</button></div>
-<div class="status" id="status">NO CARRIER</div>
-</section>
-<div class="foot"><span>000 / KEEP THE ORIGINAL</span><span>NO TIME LIMIT</span></div>
-</main>
-<script>
-(()=>{const input=document.getElementById("answer"),status=document.getElementById("status");
-document.getElementById("begin").addEventListener("click",()=>{document.getElementById("intro").hidden=true;document.getElementById("puzzle").hidden=false;input.focus()});
-function check(){const value=input.value.trim().toUpperCase();if(value==="MIRROR"){sessionStorage.setItem("no_000_pass","1");location.href="network/7f2a91c4.html"}else{status.textContent="REJECTED / "+(value?"VALUE DOES NOT MATCH":"EMPTY TRANSMISSION");input.select()}}
-document.getElementById("send").addEventListener("click",check);input.addEventListener("keydown",e=>{if(e.key==="Enter")check()});
-})();
-</script><script src="assets/lockout.js"></script></body></html>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000"><title>untitled / 000</title><style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#000;color:#ddd;font:14px/1.7 "Courier New",monospace}body{padding:18px}main{width:min(780px,100%);margin:6vh auto}.bar,.panel{border:2px solid #777;border-color:#aaa #333 #333 #aaa;background:#050505;padding:18px}.bar{padding:6px 10px;font-size:11px;display:flex;justify-content:space-between}.panel{margin-top:14px}.tiny{font-size:10px;color:#888;letter-spacing:.08em}.rule{height:1px;background:#555;margin:17px 0}.entry{display:flex;gap:8px;margin-top:16px}.entry input{flex:1;min-width:0;background:#000;color:#fff;border:2px solid #777;border-color:#333 #aaa #aaa #333;padding:12px;font:14px "Courier New"}.entry button{background:#111;color:#fff;border:2px solid #888;border-color:#aaa #333 #333 #aaa;padding:10px 16px;font:12px "Courier New";cursor:pointer}.status{color:#aaa;font-size:11px;min-height:24px;margin-top:10px}.data{font-size:13px;line-height:2;white-space:pre-wrap;overflow-wrap:anywhere;color:#eee}.foot{font-size:10px;color:#666;margin-top:16px;display:flex;justify-content:space-between}@media(max-width:520px){body{padding:10px}.panel{padding:13px}.entry{flex-direction:column}.entry button{min-height:42px}}
+</style><link rel="stylesheet" href="assets/cmd95.css"><script>document.documentElement.style.visibility="hidden";</script></head><body><main><div class="bar"><span>UNKNOWN PROCESS</span><span>SESSION 000 / RECOVERY</span></div>
+<section class="panel" id="intro"><div class="tiny">THE NULL ORDER / EXPERIMENT 000</div><div class="rule"></div><h2 style="font-weight:normal;letter-spacing:.2em;text-align:center">THE NULL ORDER</h2><p>Не всё, что скрыто, должно быть найдено.</p><p class="tiny">A SEQUENTIAL EXPERIMENT / 15 RECORDS / ONE VALID TRACE</p><div class="rule"></div><p>Первичный архив повреждён. Часть строк подменена. Не доверяйте буквам — доверяйте контрольным полям.</p><button id="begin">MOUNT ARCHIVE</button><div class="status">AWAITING INITIALIZATION</div></section>
+<section class="panel" id="puzzle" hidden><div class="tiny">DISK IMAGE / BLOCK 000 / READ ONLY</div><div class="rule"></div><p>Каждая запись имеет формат <b>A B C : X</b>. Значения A, B и C — шестнадцатеричные нибблы. X — символ, извлечённый из повреждённого сектора.</p><p class="data">01 | 5 3 6 : I
+02 | 0 6 6 : E
+03 | 0 6 4 : X
+04 | 5 9 8 : X
+05 | D 8 5 : S
+06 | E 4 8 : Q
+07 | 5 C 9 : T
+08 | 0 E E : A
+09 | 6 5 1 : V
+10 | 5 2 5 : K
+11 | 7 1 6 : L
+12 | 3 7 4 : S
+13 | 7 C B : P
+14 | 8 B 3 : P
+15 | B F 4 : M</p><div class="rule"></div><p>Контрольное поле C должно быть результатом побитового XOR первых двух значений: <b>A XOR B = C</b>. Отбросьте записи с неверной контрольной суммой. Оставшиеся символы прочитайте по возрастанию номера сектора. Получится слово, обозначающее текст, написанный поверх более раннего текста.</p><p class="tiny">NO CLOCK / DO NOT REPAIR THE ORIGINAL</p><div class="entry"><input id="answer" autocomplete="off" spellcheck="false" placeholder="RECOVERED WORD"><button id="send">VERIFY</button></div><div class="status" id="status">ARCHIVE NOT VERIFIED</div></section><div class="foot"><span>000 / KEEP THE ORIGINAL</span><span>NO TIME LIMIT</span></div></main>
+<script>(()=>{const i=document.getElementById("answer"),s=document.getElementById("status");document.getElementById("begin").onclick=()=>{document.getElementById("intro").hidden=true;document.getElementById("puzzle").hidden=false;i.focus()};function check(){if(i.value.trim().toUpperCase()==="PALIMPSEST"){sessionStorage.setItem("no_000_pass","1");location.href="network/7f2a91c4.html"}else{s.textContent="REJECTED / CHECK THE CONTROL NIBBLES";i.select()}}document.getElementById("send").onclick=check;i.onkeydown=e=>{if(e.key==="Enter")check()}})();</script><script src="assets/lockout.js"></script></body></html>
