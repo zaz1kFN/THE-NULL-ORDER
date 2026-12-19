@@ -1,0 +1,18 @@
+FIELD NOTE / 0F91C6D2
+
+A repeated identifier may indicate:
+- one object copied more than once;
+- two objects assigned the same label;
+- a later index that merged separate records;
+- a transcription error.
+
+The surviving packet does not distinguish these possibilities by itself.
+
+TASK
+Construct at least two competing provenance models.
+For each model:
+1. list the records it explains;
+2. identify the records it cannot explain;
+3. state the additional source that would discriminate between the models.
+
+Do not submit a single-word answer. A conclusion without a falsifiable alternative is incomplete.
