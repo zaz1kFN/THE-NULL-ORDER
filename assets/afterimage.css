@@ -350,3 +350,51 @@ img.visual-evidence,.frame img,.shot img,.node-link img{
 .frame,.shot,figure{display:block!important;visibility:visible!important;background:#080808!important}
 .frame img,.shot img{min-height:180px;object-fit:contain;background:#080808}
 .node-link img{max-height:230px!important;object-fit:cover!important;background:#080808}
+
+
+/* ARCHIVE AGE PASS — make the landing page feel like a recovered, hand-built web archive */
+:root{--bg:#000!important;--panel:#030303!important;--line:#555!important;--paper:#eee!important;--muted:#999!important;--acid:#fff!important;--red:#aaa!important}
+html,body{background:#000!important;background-image:none!important}
+body{font-family:"Courier New",Courier,monospace!important;font-size:13px!important;line-height:1.55!important}
+.wrap{width:min(820px,calc(100% - 28px))!important;margin:0 auto!important}
+.top{height:auto!important;min-height:34px!important;padding:7px 0!important;gap:8px!important;justify-content:flex-start!important;flex-wrap:wrap!important;border-bottom:1px dashed #666!important;font-size:10px!important;letter-spacing:0!important}
+.hero{display:block!important;min-height:0!important;padding:28px 0 22px!important}
+.hero>div:first-child{max-width:680px!important}
+.hero h1{font: bold 34px/1.05 "Courier New",monospace!important;letter-spacing:0!important;margin:12px 0!important}
+.hero h1 span{color:#fff!important}
+.eyebrow{font-size:10px!important;letter-spacing:.04em!important}
+.intro,.network-intro{font-size:12px!important;line-height:1.55!important;max-width:680px!important}
+.stamp{transform:none!important;margin:8px 0!important;padding:2px 6px!important;font-size:9px!important}
+.meta{gap:8px 18px!important;font-size:9px!important;margin-top:12px!important}
+.art{max-width:300px!important;margin:20px 0 0!important;opacity:.85!important}
+.rule{margin:12px 0 22px!important}
+.heading{display:block!important;margin:22px 0 10px!important}
+.heading h2{font-size:14px!important;letter-spacing:.02em!important;margin-top:3px!important}
+.heading p{font-size:9px!important;margin:4px 0!important}
+.layout{display:block!important}
+.panel,.challenge{min-height:0!important;padding:12px!important;margin:10px 0!important;background:#030303!important;border:1px solid #555!important}
+.stages{display:block!important}
+.stage{display:block!important;width:100%!important;padding:6px 4px!important;text-align:left!important;border:0!important;border-bottom:1px dotted #444!important;background:transparent!important;font-size:11px!important}
+.stage:hover,.stage.active{background:#111!important}
+.challenge h3{font-size:17px!important;margin:12px 0 5px!important}
+.artifact{margin:14px 0!important;padding:14px 10px!important;background:#000!important;border:1px dashed #777!important}
+.artifact:before{content:none!important;display:none!important}
+.artifact pre{font-size:12px!important;line-height:1.65!important;text-align:left!important}
+.answer{margin-top:12px!important}
+.answer input{padding:8px!important}
+button.submit{padding:8px 12px!important}
+.network{margin-top:28px!important}
+.network-grid{display:block!important}
+.node-link{display:block!important;min-height:0!important;margin:0!important;padding:10px 5px!important;border:0!important;border-top:1px dotted #555!important;background:transparent!important}
+.node-link:last-child{border-bottom:1px dotted #555!important}
+.node-link strong{display:block!important;font-size:12px!important;font-weight:normal!important;margin:5px 0!important}
+.node-num,.node-arrow{font-size:9px!important;letter-spacing:0!important}
+.node-arrow{display:block!important;margin-top:4px!important}
+.node-link img{max-width:360px!important;max-height:180px!important;object-fit:contain!important;margin:8px 0!important;border:1px solid #444!important}
+.footer,footer{margin-top:28px!important;padding:12px 0 22px!important;border-top:1px dashed #555!important;font-size:9px!important}
+a{color:#fff!important;text-decoration:underline!important;text-underline-offset:2px!important}
+a:hover{background:#222!important;text-shadow:none!important}
+.panel:hover,.node-link:hover{box-shadow:none!important}
+@media(min-width:721px){.hero{grid-template-columns:none!important}.hero .art{margin-left:0!important}.network-grid{grid-template-columns:none!important}}
+@media(max-width:720px){.hero{padding:22px 0 18px!important}.art{max-width:240px!important}.answer{flex-direction:column!important}.answer .submit{width:100%!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
