@@ -1,0 +1,13 @@
+E-021 / REGISTER EXTRACT
+row,revision,container,location,entry,confidence
+11,r0,C-04,blank,transfer pending,low
+12,r1,C-04,Annex/intake,received,medium
+13,r1,C-04,North desk,duplicate?,low
+14,r2,C-04,North desk,primary,low
+15,r3,C-04,Annex/intake,primary,medium
+16,r3,C-04,North desk,copy of 15,medium
+
+EDITOR'S NOTE
+The words "primary" and "copy" were added in revision r2.
+No surviving signature identifies the editor.
+Revision numbers are local to this register and do not establish global chronology.
