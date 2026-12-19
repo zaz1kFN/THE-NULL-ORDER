@@ -1,9 +1,9 @@
 E-019 / ANALYSIS PROTOCOL
 
 INPUTS
-- 7f3a91c2.dat
-- b18d04e6.log
-- 2c90f5aa.note
+- 73b0a9d1.q
+- 1f6c82e4.r
+- a5d19307.m
 - E-017 and E-018 source artefacts
 
 REQUIRED OUTPUT
