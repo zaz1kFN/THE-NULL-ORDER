@@ -90,7 +90,36 @@
     }
   }
 
+  async function verifyLiberGate() {
+    if (document.body.dataset.liberGate !== "true") return true;
+    const gateUrl = "https://zhxheoayhtwckeulbqyt.supabase.co/functions/v1/liber-gate";
+    const headers = { "Content-Type": "application/json", "apikey": "sb_publishable_Bpxcz56TtQlsWZdkcdL99w_FYwmpDg-" };
+    try {
+      let session = sessionStorage.getItem("no_liber_session");
+      if (session) {
+        const check = await fetch(gateUrl, { method: "POST", headers, body: JSON.stringify({ action: "check", session_token: session }) });
+        if (check.ok) return true;
+        sessionStorage.removeItem("no_liber_session");
+        session = null;
+      }
+      const pass = sessionStorage.getItem("no_liber_pass");
+      if (pass) {
+        const response = await fetch(gateUrl, { method: "POST", headers, body: JSON.stringify({ action: "redeem", access_token: pass }) });
+        const data = await response.json();
+        if (response.ok && data.ok && data.session_token) {
+          sessionStorage.setItem("no_liber_session", data.session_token);
+          sessionStorage.removeItem("no_liber_pass");
+          return true;
+        }
+      }
+    } catch (_) {}
+    document.body.innerHTML = '<main style="max-width:760px;margin:10vh auto;padding:18px;font:14px/1.7 \'Lucida Console\',monospace;color:#ddd;background:#000"><section style="border:2px solid #777;padding:24px;background:#050505"><p style="color:#20ff38">THE NULL ORDER / ACCESS CONTROL</p><h2 style="font-size:18px;font-weight:normal">NO VALID TRANSMISSION</h2><p>Основной архив не принимает прямые запросы.</p><p>Сначала восстановите сообщение в Liber Lacunae.</p><a href="/THE-NULL-ORDER/liber-lacunae/" style="color:#20ff38">RETURN TO THE FIRST RECORD</a></section></main>';
+    document.documentElement.style.visibility = "visible";
+    return false;
+  }
+
   async function init() {
+    if (!(await verifyLiberGate())) return;
     try {
       const state = await request(isFinal ? "start" : "status");
       if (state.expired) return lockPage();
