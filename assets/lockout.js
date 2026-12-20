@@ -19,8 +19,28 @@
   function lockPage(message) {
     if (locked) return;
     locked = true;
-    document.body.innerHTML = '<main style="max-width:760px;margin:10vh auto;padding:18px;font:14px/1.7 \'Lucida Console\',monospace;color:#ddd;background:#000"><div style="border:2px solid #888;padding:6px 10px;background:#111">THE NULL ORDER / ACCESS CONTROL</div><section style="border:2px solid #777;margin-top:14px;padding:24px;background:#000"><p>\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\</p><h2 style="font-size:18px;font-weight:normal">ACCESS DENIED</h2><p>24 HOUR WINDOW CLOSED</p><p>THE SESSION HAS EXPIRED.</p><p>THIS ARCHIVE IS NO LONGER AVAILABLE TO THIS SESSION.</p><p style="color:#888">ERR: NO-24H-LOCK</p></section></main>';
+    document.body.innerHTML = '<main style="max-width:760px;margin:10vh auto;padding:18px;font:14px/1.7 \'Lucida Console\',monospace;color:#ddd;background:#000"><div style="border:2px solid #888;padding:6px 10px;background:#111">THE NULL ORDER / ACCESS CONTROL</div><section style="border:2px solid #777;margin-top:14px;padding:24px;background:#000"><p>\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\</p><h2 style="font-size:18px;font-weight:normal">ACCESS DENIED</h2><p>24 HOUR WINDOW CLOSED</p><p>THE SESSION HAS EXPIRED.</p><p>THIS ARCHIVE IS NO LONGER AVAILABLE TO THIS SESSION.</p><p style="color:#888">ERR: NO-24H-LOCK</p><div style="border-top:1px solid #444;margin-top:22px;padding-top:16px"><button id="owner-reset" style="background:#111;color:#20ff38;border:1px solid #20ff38;padding:10px 14px;font:12px \'Lucida Console\',monospace;cursor:pointer">OWNER / RESET TEST SESSION</button><p id="reset-status" style="color:#888;font-size:11px">PRIVATE TEST ACCESS</p></div></section></main>';
     document.documentElement.style.visibility = "visible";
+    document.getElementById("owner-reset").onclick = async () => {
+      const token = prompt("OWNER RESET TOKEN");
+      if (!token) return;
+      const status = document.getElementById("reset-status");
+      status.textContent = "REQUESTING NEW TEST SESSION...";
+      try {
+        const response = await fetch(API, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "apikey": KEY },
+          body: JSON.stringify({ action: "owner_reset", owner_token: token })
+        });
+        const data = await response.json();
+        if (!response.ok || !data.ok || !data.player_id) throw new Error("RESET DENIED");
+        localStorage.setItem(PLAYER_KEY, data.player_id);
+        sessionStorage.clear();
+        location.reload();
+      } catch (_) {
+        status.textContent = "RESET DENIED / INVALID TOKEN";
+      }
+    };
   }
 
   function showUnavailable() {
