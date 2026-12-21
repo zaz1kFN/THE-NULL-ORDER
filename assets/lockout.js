@@ -91,7 +91,10 @@
   }
 
   async function verifyLiberGate() {
-    if (document.body.dataset.liberGate !== "true") return true;
+    // Every page loading this guard requires a server-verified LIBER LACUNAE session.
+    // Do not make this conditional on a client-editable body attribute.
+    // The LIBER LACUNAE page itself does not load this script.
+    // Always validate the server-issued session before rendering archive content.
     const gateUrl = "https://zhxheoayhtwckeulbqyt.supabase.co/functions/v1/liber-gate";
     const headers = { "Content-Type": "application/json", "apikey": "sb_publishable_Bpxcz56TtQlsWZdkcdL99w_FYwmpDg-" };
     try {
